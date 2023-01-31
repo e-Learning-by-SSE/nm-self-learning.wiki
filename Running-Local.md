@@ -1,5 +1,9 @@
 ## Tools
-NPM installieren (z.B. ArchLinux `pacman -S npm` oder Windows: https://nodejs.org/en/download/)
+Notwendige Programme:
+1. NPM (z.B. ArchLinux `pacman -S npm` oder Windows: https://nodejs.org/en/download/)
+2. Docker
+
+Dann `nx` installieren:
 ```
 npm -g install nx
 cd project
