@@ -34,7 +34,7 @@ docker compose -f compose-dev.yml up
 The project / repository root is configured as a VS Code project. Either open the folder in VS code or navigate to the folder in run the command `code .` to open the IDE.
 
 ### Recommended Extensions
-The project contains a list of recommended extensions. VS code asks to install these recommended extensions when loading the project. This [article] (https://dev.to/askrishnapravin/recommend-vs-code-extensions-to-your-future-teammates-4gkb) explains how to install these recommendations.
+The project contains a list of recommended extensions. VS code asks to install these recommended extensions when loading the project. This [article](https://dev.to/askrishnapravin/recommend-vs-code-extensions-to-your-future-teammates-4gkb) explains how to install these recommendations.
 
 ## Setup
 ```
