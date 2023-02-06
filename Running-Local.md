@@ -1,13 +1,19 @@
-## Tools
-Notwendige Programme:
-1. NPM (z.B. ArchLinux `pacman -S npm` oder Windows: https://nodejs.org/en/download/)
-2. Docker
+# Required Tools
+## NodeJS (including NPM)
+We use the latest LTS release (even version numbers).
+Installation:
+* Windows: Visit & download NodeJS from https://nodejs.org/en/download/
+* ArchLinux: `pacman -S npm`
 
-Dann `nx` installieren:
+Further, we use the [nx](https://www.npmjs.com/package/nx)-build system, which can be installed via npm. For this you need to execute the following command (required administration privileges):
 ```
 npm -g install nx
-cd project
 ```
+
+## Docker
+Auxiliary applications (database, authentication server) are shipped and executed as Docker images. Therefore, you need a Docker.
+### Windows
+Please check that you use WSL 2. [This manual](https://learn.microsoft.com/de-de/windows/wsl/install) shows how to do that. Further, we suggest to use [Docker Desktop](https://www.docker.com/products/docker-desktop/). Before starting Docker for the first time after boot, you need to ensure that the Docker service is started. This can either be done via WSL (by starting the Linux service) or be starting the Docker application, if Docker Desktop is installed. 
 
 ## Setup
 ```
