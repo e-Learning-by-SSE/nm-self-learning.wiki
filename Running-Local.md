@@ -25,7 +25,7 @@ Please check that you use WSL 2. [This manual](https://learn.microsoft.com/de-de
 ### Execution
 After Docker was installed, you can start the auxiliary services with the following command, before you start the self-learning application:
 ```
-docker compose -f compose-dev.yml up
+docker compose -f compose-dev.yml up -d
 ```
 
 ## Visual Studio Code
@@ -46,6 +46,26 @@ Allerdings muss ein Nextauth-Secret eingetragen werden:
 openssl rand -base64 32 online
 ```
 
+# Execution
+This section describes how to rund and execute the application. The following commands may be executed via a system terminal or via the terminal of VS Code.
+
+## Installing Dependencies
+Before starting the application, you may need to install required dependencies. This should be done after pulling data from the repository, as the list of dependencies may change after adding new libraries to the project:
+```
+npm install
+```
+
+## Database Preparation
+You may need to (re-)generate the database client that connects the data base with your code (ORM). This must be done when ever the schema file (located at `libs/data-access/database/prisma/schema.prisma`) was changed. Since we use [Prisma](https://www.prisma.io/), this can be done with the follwing command:
+```
+npm run prisma generate
+```
+
+Additionally, you may wipe the database (first command) and apply sample data (second command):
+```
+npx prisma db push --accept-data-loss
+npx prisma db seed
+```
 
 ## Build
 ```
