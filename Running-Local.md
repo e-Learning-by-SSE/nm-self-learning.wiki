@@ -8,7 +8,9 @@ We use the latest LTS release (even version numbers).
 Visit & download NodeJS from https://nodejs.org/en/download/. During the installation process, you may be prompted for a preferred package/ build management tool. We use `npm`.
 
 ### Installation (ArchLinux)
-`pacman -S npm`
+```
+pacman -S npm
+```
 
 ### nx (All platforms)
 Further, we use the [nx](https://www.npmjs.com/package/nx)-build system, which can be installed via npm. For this you need to execute the following command (required administration privileges):
@@ -61,11 +63,17 @@ You may need to (re-)generate the database client that connects the data base wi
 npm run prisma generate
 ```
 
-Additionally, you may wipe the database (first command) and apply sample data (second command):
+Additionally, you may create the database (first command) and apply sample data (second command):
 ```
 npx prisma db push --accept-data-loss
 npx prisma db seed
 ```
+### Troubleshoot
+If you receive an error message in the sense of:
+```
+Can't reach database server at `localhost`:`5432`
+```
+You should check if your database configuration files (`.env` and `compose-dev.yml`) are consistent.
 
 ## Build
 ```
