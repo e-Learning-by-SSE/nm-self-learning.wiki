@@ -12,8 +12,15 @@ npm -g install nx
 
 ## Docker
 Auxiliary applications (database, authentication server) are shipped and executed as Docker images. Therefore, you need a Docker.
-### Windows
-Please check that you use WSL 2. [This manual](https://learn.microsoft.com/de-de/windows/wsl/install) shows how to do that. Further, we suggest to use [Docker Desktop](https://www.docker.com/products/docker-desktop/). Before starting Docker for the first time after boot, you need to ensure that the Docker service is started. This can either be done via WSL (by starting the Linux service) or be starting the Docker application, if Docker Desktop is installed. 
+
+### Installation (Windows)
+Please check that you use WSL 2. [This manual](https://learn.microsoft.com/de-de/windows/wsl/install) shows how to do that. Further, we suggest to use [Docker Desktop](https://www.docker.com/products/docker-desktop/). Before starting Docker for the first time after boot, you need to ensure that the Docker service is started. This can either be done via WSL (by starting the Linux service) or be starting the Docker application, if Docker Desktop is installed.
+
+### Execution
+After Docker was installed, you can start the auxiliary services with the following command, before you start the self-learning application:
+```
+docker compose -f compose-dev.yml up
+```
 
 ## Setup
 ```
