@@ -7,8 +7,6 @@ We use the latest LTS release (even version numbers).
 ### Installation (Windows)
 Visit & download NodeJS from https://nodejs.org/en/download/. During the installation process, you may be prompted for a preferred package/ build management tool. We use `npm`.
 
-### Installation (ArchLinux)
-
 ### nx (All platforms)
 Further, we use the [nx](https://www.npmjs.com/package/nx)-build system, which can be installed via npm. For this you need to execute the following command (required administration privileges):
 ```
