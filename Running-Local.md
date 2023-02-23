@@ -97,6 +97,10 @@ Check if you need to setup your prisma database. See section above for seeding.
 
 If you get this message on login attempts, this can have multiple reasons. A common one is to check if the fake-oidc server is accessable. Open a browser and go to "http://localhost:8090". If you get an SSL error and you don't want to use SSL, you must disable it.
 
+**NextAuth 'Not Found'**:
+
+When this error occurs after you changed your NextAuth ISSUER settings, you may have a trailing slash in your URI which is not allowed. 
+
 ## Build
 ```
 npm install
