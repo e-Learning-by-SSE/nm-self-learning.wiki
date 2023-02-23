@@ -69,11 +69,29 @@ npx prisma db push --accept-data-loss
 npx prisma db seed
 ```
 ### Troubleshoot
-If you receive an error message in the sense of:
+
+**"Can't reach database server":**
 ```
 Can't reach database server at `localhost`:`5432`
 ```
-You should check if your database configuration files (`.env` and `compose-dev.yml`) are consistent.
+You should check if your database configuration files (`.env` and `compose-dev.yml`) are consistent in the port, username and password of the database server. 
+
+**"Invalid Type":**
+```
+    {
+      code: 'invalid_type',
+      expected: 'string',
+      received: 'undefined',
+      path: [Array],
+      message: 'Required'
+    }
+  ],
+  addIssue: [Function (anonymous)],
+  addIssues: [Function (anonymous)],
+  errors: [
+```
+Message can appear when you access several sites (e.g. the after pressing the login button). 
+Check if you need setup your prisma database. See section above for seeding. 
 
 ## Build
 ```
