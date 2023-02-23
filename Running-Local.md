@@ -93,6 +93,9 @@ You should check if your database configuration files (`.env` and `compose-dev.y
 Message can appear when you access several sites (e.g. the after pressing the login button). 
 Check if you need setup your prisma database. See section above for seeding. 
 
+**NextAuth 'expected 200 OK, got: 400 Bad Request':**
+If you get this message on login attempts, this can have multiple reasons. A common one is to check if the fake-oidc server is accessable. Open a browser and go to "http://localhost:8090". If you get an SSL error and you don't want to use SSL, you must disable it.
+
 ## Build
 ```
 npm install
