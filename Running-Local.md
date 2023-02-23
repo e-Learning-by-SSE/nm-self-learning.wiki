@@ -74,7 +74,7 @@ npx prisma db seed
 ```
 Can't reach database server at `localhost`:`5432`
 ```
-You should check if your database configuration files (`.env` and `compose-dev.yml`) are consistent in the port, username and password of the database server. 
+You should check if your database configuration files (`.env` and `compose-dev.yml`) are consistent in respect to the port, username and password of the database server. 
 
 **"Invalid Type":**
 ```
@@ -91,9 +91,10 @@ You should check if your database configuration files (`.env` and `compose-dev.y
   errors: [
 ```
 Message can appear when you access several sites (e.g. the after pressing the login button). 
-Check if you need setup your prisma database. See section above for seeding. 
+Check if you need to setup your prisma database. See section above for seeding. 
 
 **NextAuth 'expected 200 OK, got: 400 Bad Request':**
+
 If you get this message on login attempts, this can have multiple reasons. A common one is to check if the fake-oidc server is accessable. Open a browser and go to "http://localhost:8090". If you get an SSL error and you don't want to use SSL, you must disable it.
 
 ## Build
