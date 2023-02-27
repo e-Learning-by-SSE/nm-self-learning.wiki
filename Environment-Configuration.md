@@ -1,3 +1,3 @@
 | env-Key | Default | Description |
 |---------|---------|-------------|
-| BASE_PATH| "" | |
+| NEXT_PUBLIC_BASE_PATH| "" | |
