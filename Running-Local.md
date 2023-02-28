@@ -52,6 +52,14 @@ Before starting the application, you may need to install required dependencies. 
 npm install
 ```
 
+## Starting Docker
+Before you can run the application, you need to start the development environment. First, check that the Docker service is running. If you have installed Docker Desktop on Windows, you may open the start menu, enter `Docker`, and hit Return. This will lunch the Docker service and you can see the status in the system tray.
+
+When the Docker service is running, you may enter the following command inside the project folder to start the development environment:
+```
+docker compose -f compose-dev.yml up -d
+```
+
 ## Database Preparation
 You may need to (re-)generate the database client that connects the data base with your code (ORM). This must be done when ever the schema file (located at `libs/data-access/database/prisma/schema.prisma`) was changed. Since we use [Prisma](https://www.prisma.io/), this can be done with the follwing command:
 ```
@@ -63,7 +71,24 @@ Additionally, you may create the database (first command) and apply sample data 
 npx prisma db push --accept-data-loss
 npx prisma db seed
 ```
-### Troubleshoot
+
+## Running
+After the development environment was started, you may start the application as follows:
+
+### Running in Watchmode (Recommended)
+The following command will compile pages on the fly (when they are needed / changed). This is much slower then in production, but recommended for development as you can see your changes immediately.
+```
+nx serve site
+```
+
+### Build and Run (For Production)
+The following commands are intended to compile and execute the application. The application won't be re-compiled on changes, which makes the execution much faster. This is intended for production or to test production setting.
+```
+nx build
+npm run start:prod
+```
+
+## Troubleshoot
 
 **"Can't reach database server":**
 ```
@@ -95,15 +120,3 @@ If you get this message on login attempts, this can have multiple reasons. A com
 **NextAuth 'Not Found'**:
 
 When this error occurs after you changed your NextAuth ISSUER settings, you may have a trailing slash in your URI which is not allowed. 
-
-## Build
-```
-npm install
-nx build
-```
-
-## Run
-```
-docker compose -f compose-dev.yml up -d
-nx serve site
-```
