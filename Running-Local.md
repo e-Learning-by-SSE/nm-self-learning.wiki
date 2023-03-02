@@ -38,6 +38,8 @@ The project is configured via a `.env` file. The project contains an example, wh
 ```
 mv .env.example .env
 ```
+Please be careful not to upload the `.env` as this may lead to conflicts.
+
 Afterwards, you may make local modifications. As there is no `NEXTAUTH_SECRET` predefined, which is mandatory, you need to set a random secret.
 ```
 openssl rand -base64 32 online
