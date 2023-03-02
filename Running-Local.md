@@ -33,15 +33,18 @@ The project / repository root is configured as a VS Code project. Either open th
 ### Recommended Extensions
 The project contains a list of recommended extensions. VS code asks to install these recommended extensions when loading the project. This [article](https://dev.to/askrishnapravin/recommend-vs-code-extensions-to-your-future-teammates-4gkb) explains how to install these recommendations.
 
-## Setup
+# Setup
+The project is configured via a `.env` file. The project contains an example, which may be used as an template. For this, you need to rename `.env.example` to `.env`:
 ```
 mv .env.example .env
 ```
-Die Werte in der .env Anpassen. Die Standard-Werte für die Datenbank in der Beispiel-env müssen für das docker-dev setup nicht angepasst werden.
-Allerdings muss ein Nextauth-Secret eingetragen werden:
+Afterwards, you may make local modifications. As there is no `NEXTAUTH_SECRET` predefined, which is mandatory, you need to set a random secret.
 ```
 openssl rand -base64 32 online
 ```
+The default values for accessing the database are already in conjuntion to the `compose-dev.yml` file and, thus, won'T need to be re-configured.
+
+See the [[Environment-Configuration page|Environment-Configuration]] for a detailed description of possible configuration values.
 
 # Execution
 This section describes how to rund and execute the application. The following commands may be executed via a system terminal or via the terminal of VS Code.
