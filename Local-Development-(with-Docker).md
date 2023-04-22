@@ -21,7 +21,7 @@ Diese Anleitung beschreibt ein lokales Development-Setup mit Docker. Ziel ist ei
 ### B. VSCode
 1. Es taucht ein Popup (unten Rechts) auf: "Do you want to install the recommended extensions", diesen mit "Intall" bestätigen. 
 2. Ein Terminal öffnen (z.B. Ctrl + Shift + ö)
-3. `npm install` wenn hierbei ein Fehler geworfen wird, mit dem `--unsafe-perm` Parameter einmalig ausführen und ggf. wiederholen.
+3. `npm install` wenn hierbei ein Fehler geworfen wird, mit dem `--unsafe-perm=true --allow-root` Parameter einmalig ausführen und ggf. wiederholen.
 4. `nx serve site`
 
 > Note:
@@ -30,5 +30,6 @@ Diese Anleitung beschreibt ein lokales Development-Setup mit Docker. Ziel ist ei
 > - git 
 > - node/npm
 
-
+### Extensions
+VSCode-Erweiterungen müssen nun immer im Cotnainer install
 
