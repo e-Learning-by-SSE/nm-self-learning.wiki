@@ -1,7 +1,6 @@
 Diese Anleitung beschreibt ein lokales Development-Setup mit Docker. Ziel ist ein einfaches Einrichten aller benötigten Tools mithilfe von Docker. Benötigt werden folgende Tools:
-
-- Visual Studio Code
-- Docker Desktop
+- [Visual Studio Code](https://code.visualstudio.com/)
+- [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 
 ## Einrichtung
 ### A. Docker Desktop
@@ -22,7 +21,8 @@ Diese Anleitung beschreibt ein lokales Development-Setup mit Docker. Ziel ist ei
 1. Es taucht ein Popup (unten Rechts) auf: "Do you want to install the recommended extensions", diesen mit "Intall" bestätigen. 
 2. Ein Terminal öffnen (z.B. Ctrl + Shift + ö)
 3. `npm install`
-4. `nx serve site`
+4. Kopieren von `.env.example` -> `.env`
+5. `nx serve site`
 
 > Note:
 > U.A sind folgende Tools installiert:
@@ -31,5 +31,5 @@ Diese Anleitung beschreibt ein lokales Development-Setup mit Docker. Ziel ist ei
 > - node/npm
 
 ### Extensions
-VSCode-Erweiterungen müssen nun immer im Cotnainer install
-
+#### Github CoPilot
+TODO
