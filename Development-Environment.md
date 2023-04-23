@@ -95,7 +95,13 @@ Before you can run the application, you need to start the development environmen
 
 When the Docker service is running, you may enter the following command inside the project folder to start the development environment:
 ```
-docker compose -f compose-dev.yml up -d
+docker run -d \
+  --name dev-db \
+  -e POSTGRES_USER=username \
+  -e POSTGRES_PASSWORD=password \
+  -e POSTGRES_DB=SelfLearningDb \
+  -v dev_db_data:/var/lib/postgresql/data \
+  postgres:13
 ```
 
 ## Database Preparation
