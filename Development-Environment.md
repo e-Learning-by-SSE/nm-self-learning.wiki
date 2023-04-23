@@ -13,8 +13,7 @@ Here, we explain the tools and setup to develop and run the self-learn platform 
       - [Execution](#execution)
     - [Visual Studio Code](#visual-studio-code)
       - [Recommended Extensions](#recommended-extensions)
-- [Setup](#setup)
-  - [Environment Configuration](#environment-configuration)
+- [Environment Configuration](#environment-configuration)
 - [Execution](#execution-1)
   - [Installing Dependencies](#installing-dependencies)
   - [Starting Docker](#starting-docker)
@@ -66,7 +65,7 @@ The project / repository root is configured as a VS Code project. Either open th
 #### Recommended Extensions
 The project contains a list of recommended extensions. VS code asks to install these recommended extensions when loading the project. This [article](https://dev.to/askrishnapravin/recommend-vs-code-extensions-to-your-future-teammates-4gkb) explains how to install these recommendations.
 
-# Setup
+# Environment Configuration
 The project is configured via a `.env` file. The project contains an example, which may be used as an template. For this, you need to rename `.env.example` to `.env`:
 ```
 mv .env.example .env
