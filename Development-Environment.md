@@ -1,16 +1,18 @@
 Here, we explain the tools and setup to develop and run the self-learn platform locally.
 
-## Table of Contents
+# Table of Contents
 
 - [Required Tools](#required-tools)
-  - [NodeJS (including NPM)](#nodejs-including-npm)
-    - [Installation (Windows)](#installation-windows)
-    - [nx (All platforms)](#nx-all-platforms)
-  - [Docker](#docker)
-    - [Installation (Windows)](#installation-windows-1)
-    - [Execution](#execution)
-  - [Visual Studio Code](#visual-studio-code)
-    - [Recommended Extensions](#recommended-extensions)
+  - [Docker Environment (Recommended)](#docker-environment-recommended)
+  - [Manual Environment Setup](#manual-environment-setup)
+    - [NodeJS (including NPM)](#nodejs-including-npm)
+      - [Installation (Windows)](#installation-windows)
+      - [nx (All platforms)](#nx-all-platforms)
+    - [Docker](#docker)
+      - [Installation (Windows)](#installation-windows-1)
+      - [Execution](#execution)
+    - [Visual Studio Code](#visual-studio-code)
+      - [Recommended Extensions](#recommended-extensions)
 - [Setup](#setup)
   - [Environment Configuration](#environment-configuration)
 - [Execution](#execution-1)
