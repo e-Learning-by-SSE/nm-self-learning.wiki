@@ -22,6 +22,7 @@ Diese Anleitung beschreibt ein lokales Development-Setup mit Docker. Ziel ist ei
 2. Ein Terminal öffnen (z.B. Ctrl + Shift + ö)
 3. `npm install`
 4. Kopieren von `.env.example` -> `.env`
+    - Die `DATABASE_URL` muss von `localhost` auf `dev-db` angepasst werden.
 5. `nx serve site`
 
 > Note:
