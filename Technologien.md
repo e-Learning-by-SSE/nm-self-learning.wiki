@@ -1,3 +1,8 @@
+typescript
+next.js
+tailwind
+
+
 Zod
 
 
