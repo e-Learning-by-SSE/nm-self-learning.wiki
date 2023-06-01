@@ -1,5 +1,5 @@
 Diese Anleitung beschreibt ein lokales Development-Setup mit Docker. Ziel ist ein einfaches Einrichten aller benötigten Tools mithilfe von Docker. Benötigt werden folgende Tools:
-- [Visual Studio Code](https://code.visualstudio.com/)
+- [Visual Studio Code](https://code.visualstudio.com/) mit diesem [Plugin](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) (wird in einem späteren Schritt auch automatisch angeboten).
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 
 ## Einrichtung
