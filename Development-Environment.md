@@ -121,7 +121,17 @@ After the development environment was started, you may start the application as 
 ### Running in Watchmode (Recommended)
 The following command will compile pages on the fly (when they are needed / changed). This is much slower then in production, but recommended for development as you can see your changes immediately.
 ```
-nx serve site
+npm start
+```
+
+If you want to use prisma studio:
+```
+npx prisma studio
+```
+
+For an easy start, you can use the following script:
+```
+./scripts/dev-start.sh
 ```
 
 ### Build and Run (For Production)
