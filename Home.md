@@ -1,5 +1,8 @@
 Welcome to the nm-self-learning wiki!
 
+# This table is discontinued. We using github releases now: https://github.com/e-Learning-by-SSE/nm-self-learning/releases
+
+
 |Version | Release Date | Desc |
 |--------|------|------| 
 | 0.3.3  | 2023-07-16 | Fixes a plausible bug where the script.js is not loaded when using a custom base path for the next application |
