@@ -25,5 +25,10 @@ Diese Anleitung beschreibt ein lokales Development-Setup mit Docker. Ziel ist ei
 5. Befehl zum vorbereiten der Umgebung: `bash scripts/checkout.sh` (hier wird u.A. ein "git pull" ausgeführt. Der Befehl kann zu Beginn eines Entiwcklungsprozesses ausgeführt werden)
 6. Starten: `bash scripts/dev-start.sh`
 
+Bitte achtet darauf, dass die Zeilenenden auf "LF" gestellt sind:
+![grafik](https://github.com/e-Learning-by-SSE/nm-self-learning/assets/113825305/9e5d4b7b-0e74-4edf-9a95-3d375bfca8e9)
+
+
+
 > Note:
 > In dieser Anleitung wird nur der bequemste Weg kurz erklärt. Für eine vollständigere Erklärung, was an welchen Stellen passiert, schaut bitte in 
