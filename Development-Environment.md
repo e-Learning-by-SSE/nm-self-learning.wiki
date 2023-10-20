@@ -29,7 +29,7 @@ Here, we explain the tools and setup to develop and run the self-learn platform 
 Choose between one of the two ways to install the
 
 ## Docker Environment (Recommended)
-Please have a look at this installation (currently only in german available): [Development Environment with Docker](../Development-Environment-with-Docker).
+Please have a look at this installation (currently only in german available): [Development Environment with Docker](../wiki/Development-Environment-with-Docker).
 For this method you only need a basic installation of Docker Desktop and Visual Studio Code. The rest of the development setup is automatically setup and configured through docker.
 
 ## Manual Environment Setup
