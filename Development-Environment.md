@@ -29,7 +29,7 @@ Here, we explain the tools and setup to develop and run the self-learn platform 
 Choose between one of the two ways to install the
 
 ## Docker Environment (Recommended)
-Please have a look at this installation (currently only in german available): [Development Environment with Docker](../wiki/Development-Environment-with-Docker).
+Please have a look at this installation (currently available only in German): [Development Environment with Docker](https://github.com/e-Learning-by-SSE/nm-self-learning/wiki/Development-Environment-with-Docker).
 For this method you only need a basic installation of Docker Desktop and Visual Studio Code. The rest of the development setup is automatically setup and configured through docker.
 
 ## Manual Environment Setup
@@ -72,16 +72,20 @@ mv .env.example .env
 ```
 Please be careful not to upload the `.env` as this may lead to conflicts.
 
-Afterwards, you may make local modifications. As there is no `NEXTAUTH_SECRET` predefined, which is mandatory, you need to set a random secret.
+You can fill the `.env` file with values automatically by running the script `docker/entry.sh`.
+
+Afterwards, you may make local modifications. As there is no `NEXTAUTH_SECRET` predefined, which is mandatory, you need to set a random secret. Create a random secret with following command:
 ```
-openssl rand -base64 32 online
+openssl rand -base64 32
 ```
-The default values for accessing the database are already in conjuntion to the `compose-dev.yml` file and, thus, won'T need to be re-configured.
+And set the random secret in value for `NEXTAUTH_SECRET`. The default values for accessing the database are already in conjunction to the `compose-dev.yml` file and, thus, won't need to be re-configured.
+
+In the file `.env` set a value of `NEXT_PUBLIC_IS_DEMO_INSTANCE` to `true` (enables login in the web app).
 
 See the [[Environment-Configuration page|Environment-Configuration]] for a detailed description of possible configuration values.
 
 # Execution
-This section describes how to rund and execute the application. The following commands may be executed via a system terminal or via the terminal of VS Code.
+This section describes how to run and execute the application. The following commands may be executed via a system terminal or via the terminal of VS Code.
 
 ## Installing Dependencies
 Before starting the application, you may need to install required dependencies. This should be done after pulling data from the repository, as the list of dependencies may change after adding new libraries to the project:
