@@ -18,7 +18,7 @@ Here, we explain the tools and setup to develop and run the self-learn platform 
   - [Installing Dependencies](#installing-dependencies)
   - [Starting Docker](#starting-docker)
   - [Database Preparation](#database-preparation)
-    - [Develop with prisma](develop-with-prisma)
+    - [Develop with prisma](#develop-with-prisma)
   - [Running](#running)
     - [Running in Watchmode (Recommended)](#running-in-watchmode-recommended)
     - [Build and Run (For Production)](#build-and-run-for-production)
