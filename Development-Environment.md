@@ -22,6 +22,7 @@ Here, we explain the tools and setup to develop and run the self-learn platform 
     - [Running in Watchmode (Recommended)](#running-in-watchmode-recommended)
     - [Build and Run (For Production)](#build-and-run-for-production)
 - [Troubleshoot](#troubleshoot)
+- [Production Build](#production)
 
 
 # Required Tools
@@ -113,11 +114,13 @@ You may need to (re-)generate the database client that connects the data base wi
 npm run prisma generate
 ```
 
-Additionally, you may create the database (first command) and apply sample data (second command):
+Additionally, you may create the database (first command) and apply sample data (second command). Keep in mind that this will delete the content of your tables: 
 ```
 npx prisma db push --accept-data-loss
 npx prisma db seed
 ```
+
+> Note: For simpler use, you can use `npm run prisma:seed` which does all of this at once.
 
 ## Running
 After the development environment was started, you may start the application as follows:
@@ -128,20 +131,17 @@ The following command will compile pages on the fly (when they are needed / chan
 npm start
 ```
 
-If you want to use prisma studio:
+If you want to use prisma studio to easly access the database during development run this:
 ```
 npx prisma studio
 ```
 
-For an easy start, you can use the following script:
-```
-./scripts/dev-start.sh
-```
+> Note: For simpler use, you can use `npm run dev` to start the watch mode and prisma studio at the same time. 
 
 ### Build and Run (For Production)
 The following commands are intended to compile and execute the application. The application won't be re-compiled on changes, which makes the execution much faster. This is intended for production or to test production setting.
 ```
-nx build
+npm run build
 npm run start:prod
 ```
 
@@ -177,3 +177,24 @@ If you get this message on login attempts, this can have multiple reasons. A com
 **NextAuth 'Not Found'**:
 
 When this error occurs after you changed your NextAuth ISSUER settings, you may have a trailing slash in your URI which is not allowed. 
+
+## Production
+
+```bash
+# Install dependencies
+npm ci
+
+# [DEMO ONLY] Apply database schema
+npm run prisma db push --accept-data-loss
+
+# [DEMO ONLY] Seed database with demo data
+npm run prisma db seed
+
+# Build application
+npm run build --omit=dev
+
+# Start server (at http://localhost:4200)
+npm run start:prod
+```
+
+>Note: We recommend using our built docker images available at https://github.com/e-Learning-by-SSE/nm-self-learning/pkgs/container/nm-self-learning
