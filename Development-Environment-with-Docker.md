@@ -30,4 +30,4 @@ Please ensure that line endings are set to "LF":
 ![Image](https://github.com/e-Learning-by-SSE/nm-self-learning/assets/113825305/9e5d4b7b-0e74-4edf-9a95-3d375bfca8e9)
 
 > Note:
-> This guide briefly explains the most convenient method. For a more complete explanation of what happens at each stage, please refer to 
+> This guide briefly explains the most convenient method. For a more complete explanation of what happens at each stage or how to work with the provided infrastructure, please refer to https://github.com/e-Learning-by-SSE/nm-self-learning/wiki/Development-Environment
