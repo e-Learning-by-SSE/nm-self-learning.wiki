@@ -67,6 +67,16 @@ The project / repository root is configured as a VS Code project. Either open th
 #### Recommended Extensions
 The project contains a list of recommended extensions. VS code asks to install these recommended extensions when loading the project. This [article](https://dev.to/askrishnapravin/recommend-vs-code-extensions-to-your-future-teammates-4gkb) explains how to install these recommendations.
 
+In short: in VS Code, press `F1` to open the command palette and search for `Extensions: Show Recommended Extensions`. Afterwards, the plugins will appear in your sidebar with an `Install` button.
+
+An excerpt of the extensions we use: 
+-   [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode): Code formatter
+-   [ESLint](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode): Static analysis and coding style guidelines
+-   [Tailwind CSS IntelliSense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss): IntelliSense for Tailwind CSS classes
+-   [Nx Console](https://marketplace.visualstudio.com/items?itemName=nrwl.angular-console): UI for Nx commands
+-   [Jest Runner](https://marketplace.visualstudio.com/items?itemName=firsttris.vscode-jest-runner): Simple way to run or debug a single (or multiple) tests from context-menu or via code lens
+-   [Prisma](https://marketplace.visualstudio.com/items?itemName=Prisma.prisma): Adds syntax highlighting, formatting, auto-completion, jump-to-definition and linting for .prisma files
+
 # Environment Configuration
 The project is configured via a `.env` file. The project contains an example, which may be used as an template. For this, you need to rename `.env.example` to `.env`:
 ```
