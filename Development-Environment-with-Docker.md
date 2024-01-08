@@ -20,7 +20,7 @@ This guide describes a local development setup using Docker, aiming to simplify 
 ### B. VSCode
 1. A popup appears (bottom right): "Do you want to install the recommended extensions", confirm with "Install". 
 2. Copy `.env.example` to `.env`.
-   - Change the `DATABASE_URL` from `localhost` to `dev-db`.
+   - 2.1 Change the `DATABASE_URL` from `localhost` to `dev-db`.
 3. Development with npm
    - 3.1 Run `npm install` to install dependencies.
    - 3.2 Run `npm run prisma:seed` to prepare the database (errors may occur if the DB is not up or if you skipped step 2).
