@@ -21,6 +21,7 @@ Here, we explain the tools and setup to develop and run the self-learn platform 
   - [Running](#running)
     - [Running in Watchmode (Recommended)](#running-in-watchmode-recommended)
     - [Build and Run (For Production)](#build-and-run-for-production)
+    - [Testing in development](#testing-in-development)
 - [Troubleshoot](#troubleshoot)
 - [Production Build](#production)
 
@@ -144,6 +145,18 @@ The following commands are intended to compile and execute the application. The 
 npm run build
 npm run start:prod
 ```
+
+## Testing in development
+
+```
+# Run all tests
+npm run test
+
+# Testing a specific application or library
+nx test [APPLICATION_NAME / LIBRARY_NAME] [--watch]
+```
+
+When using the [Jest Runner](https://marketplace.visualstudio.com/items?itemName=firsttris.vscode-jest-runner) extension during development, you will see a Run and Debug CodeLens button above your tests. Use these to start individual tests. Additionally, you may want to configure "jestrunner.runOptions": ["--watch"] in your VS Code's settings.json (or using the Settings UI Extensions > Jest-Runner Config > Run Options > Add Item -> "--watch"). Afterwards, your tests will automatically start with watch mode enabled.
 
 ## Troubleshoot
 
