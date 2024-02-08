@@ -101,7 +101,13 @@ See the [[Environment-Configuration page|Environment-Configuration]] for a detai
 This section describes how to run and execute the application. The following commands may be executed via a system terminal or via the terminal of VS Code.
 
 ## Installing Dependencies
-Before starting the application, you may need to install required dependencies. This should be done after pulling data from the repository, as the list of dependencies may change after adding new libraries to the project:
+Before starting the application, you may need to install required dependencies. This should be done after pulling data from the repository, as the list of dependencies may change after adding new libraries to the project.
+
+Since we developed own libraries which aren't available in the default npm repositories, you have to add our own github packages registry.
+
+1. Copy `.npmrc.example` to `.npmrc` and add your github auth token. 
+   1.1 As an alternative, you can set the auth token to your environment, e.g. `export NPM_TOKEN=gh....` if you don't want to add it to the file. 
+2. Run
 ```
 npm install
 ```
