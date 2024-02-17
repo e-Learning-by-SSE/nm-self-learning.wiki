@@ -1,5 +1,44 @@
 
+Development Structure
 
-was ist in app/site und app/site-e2e?
+## Libraries
+```
+libs/
+├── data-access
+│   ├── api
+│   ├── api-client
+│   └── database
+│       ├── prisma
+├── feature
+│   ├── admin
+│   ├── completion
+│   ├── enrollment
+│   ├── lesson
+│   ├── question-types
+│   ├── quiz
+│   └── teaching
+├── ui
+│   ├── common
+│   ├── course
+│   ├── forms
+│   ├── layouts
+│   └── lesson
+└── util
+    ├── common
+    ├── http
+    ├── markdown
+    ├── testing
+    └── types
+```
 
-was ist in den libs und wann ist etwas in libs?
+### data-access
+Defines data access and api clients. 
+
+### feature
+Non-reusable components. Feature specific
+
+### ui
+Jede reusable component. Typically uncontrolled component but not directly specified. 
+
+### util 
+Reusable helpers. 
