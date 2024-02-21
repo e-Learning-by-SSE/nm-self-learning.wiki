@@ -1,6 +1,8 @@
 
 Development Structure
 
+- We use package-by-feature naming for libs and directories. 
+
 ## Libraries
 ```
 libs/
