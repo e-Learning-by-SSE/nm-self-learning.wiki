@@ -107,9 +107,18 @@ Since we developed own libraries which aren't available in the default npm repos
 
 1. Copy `.npmrc.example` to `.npmrc` and add your github auth token. 
    1.1 As an alternative, you can set the auth token to your environment, e.g. `export NPM_TOKEN=gh....` if you don't want to add it to the file. 
-2. Run
+2. Run the following
 ```
 npm install
+```
+
+> Note: 
+> A common mistake is to remove the double slashes at the start of the second line. They are indeed a part of the configuration and must not be removed. 
+
+The final result (in case you don't want to export the token as environment variable): 
+```
+@e-learning-by-sse:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=gh_.....
 ```
 
 ## Starting Docker
