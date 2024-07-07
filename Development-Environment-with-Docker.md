@@ -1,34 +1,62 @@
-This guide describes a local development setup using Docker, aiming to simplify the setup of all necessary tools with Docker. The following tools are required:
-- [Visual Studio Code](https://code.visualstudio.com/) with this [plugin](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) (which will also be automatically offered at a later step).
-- [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+# Guide: Local Development Setup Using Docker
 
-## Setup
-### A. Docker Desktop
-1. Start Docker Desktop.
-2. Go to the tab `Dev Environment > Create new`.
-3. Enter the following information:
-   - Choose a name.
-   - Use this GIT Repo: https://github.com/e-Learning-by-SSE/nm-self-learning.git
-   - Select Visual Studio Code as the IDE.
-4. After successful installation, two containers will appear. Select "Open in VSCode" for the "app" container.
+This guide outlines the steps to set up a local development environment using Docker, aiming to streamline the process of installing all necessary tools.
 
-> Note:
-> - The Docker image in .docker/Dockerfile is used. If dependencies are needed, they can be added there.
-> - Docker Desktop uses volumes for the code, so it remains intact even if the container is stopped.
-> - A Postgres database is set up automatically.
+## Quick Setup
 
-### B. VSCode
-1. A popup appears (bottom right): "Do you want to install the recommended extensions", confirm with "Install". 
-2. Copy `.env.example` to `.env`.
-   - 2.1 Change the `DATABASE_URL` from `localhost` to `dev-db`.
-3. Copy `.npmrc.example` to `.npmrc` and add your personal github token to environment or set it directly in the file
-4. Development with npm
-   - 3.1 Run `npm install` to install dependencies.
-   - 3.2 Run `npm run prisma:seed` to prepare the database (errors may occur if the DB is not up or if you skipped step 2).
-   - 3.3 Run `npm run dev` to start a webserver on localhost:4200 and Prisma Studio, a database viewer, on localhost:5555.
+### 1. Install Docker and VSCode
 
-Please ensure that line endings are set to "LF":
-![Image](https://github.com/e-Learning-by-SSE/nm-self-learning/assets/113825305/9e5d4b7b-0e74-4edf-9a95-3d375bfca8e9)
+- Ensure Docker is installed on your system.
+- Install Visual Studio Code (VSCode) along with the [Dev Container Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers).
 
-> Note:
-> This guide briefly explains the most convenient method. For a more complete explanation of what happens at each stage or how to work with the provided infrastructure, please refer to https://github.com/e-Learning-by-SSE/nm-self-learning/wiki/Development-Environment
+### 2. Use a Bootstrapper Script
+
+The easiest way to set up your environment is by running the bootstrapper script directly in your shell. Note: This will execute code directly in your terminal.
+
+#### For Linux:
+```bash
+curl https://raw.githubusercontent.com/e-Learning-by-SSE/infrastructure-devenv/main/bootstrap/bootstrap.sh | bash -c -- --repo 'https://github.com/nm-self-learning/nm-self-learning' --project selflearn-devenv
+```
+
+#### For Windows:
+```powershell
+Invoke-WebRequest -Uri "https://raw.githubusercontent.com/e-Learning-by-SSE/infrastructure-devenv/main/bootstrap/bootstrap.ps1" -OutFile "bootstrap.ps1"
+.\bootstrap.ps1 -repo 'https://github.com/e-learning-by-sse/nm-self-learning' -project selflearn-devenv
+```
+
+### 3. Launch VSCode
+
+- Open the command palette in VSCode (press `F1`).
+- Select `Dev Containers: Attach to running container` and choose the container with "app" in its name.
+
+By following these steps, you'll have a fully functional development environment set up using Docker and VSCode.
+
+## Additional VSCode Setup
+
+### 1. Install Recommended Extensions
+
+- A popup will appear at the bottom right asking, "Do you want to install the recommended extensions?" Confirm with "Install."
+
+### 2. Configure Environment Variables
+
+- Copy `.env.example` to `.env`.
+  - Change the `DATABASE_URL` from `localhost` to `dev-db`.
+
+### 3. Configure npm
+
+- Copy `.npmrc.example` to `.npmrc`.
+  - Add your personal GitHub token to the environment or set it directly in the file.
+
+### 4. Development with npm
+
+1. Run `npm install` to install dependencies.
+2. Run `npm run prisma:seed` to prepare the database (errors may occur if the database is not up or if you skipped step 2).
+3. Run `npm run dev` to start a web server on `localhost:4200` and Prisma Studio, a database viewer, on `localhost:5555`.
+
+### Ensure Line Endings are Set to "LF"
+
+![Line Endings](https://github.com/e-Learning-by-SSE/nm-self-learning/assets/113825305/9e5d4b7b-0e74-4edf-9a95-3d375bfca8e9)
+
+## Note
+
+This guide briefly explains the most convenient method. For a more complete explanation of what happens at each stage or how to work with the provided infrastructure, please refer to the [Development Environment Wiki](https://github.com/e-Learning-by-SSE/nm-self-learning/wiki/Development-Environment).
