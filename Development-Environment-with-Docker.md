@@ -12,7 +12,8 @@ This guide outlines the steps to set up a local development environment using Do
 
    - For Linux:
    ```bash
-   curl https://raw.githubusercontent.com/e-Learning-by-SSE/infrastructure-devenv/main/bootstrap/bootstrap.sh | bash -s -- --repo 'https://github.com/nm-self-learning/nm-self-learning' --project selflearn-devenv
+    curl -o bootstrap.sh https://raw.githubusercontent.com/e-Learning-by-SSE/infrastructure-devenv/main/bootstrap/bootstrap.sh 
+    bash bootstrap.sh --repo 'https://github.com/e-learning-by-sse/nm-self-learning' --project selflearn-devenv
    ```
 
    - For Windows:
@@ -21,6 +22,7 @@ This guide outlines the steps to set up a local development environment using Do
    .\bootstrap.ps1 -repo 'https://github.com/e-learning-by-sse/nm-self-learning' -project selflearn-devenv
    ```
 
+   When you want to relaunch the container, you can ommit the first command for downloading the script. If you want to start with a freshly cloned repository each time, appen the command with `--delete` argument. 
 3. **Launch VSCode**:  
    Open the command palette in VSCode (press `F1`). Select `Dev Containers: Attach to running container` and choose the container with "app" in its name.
 
