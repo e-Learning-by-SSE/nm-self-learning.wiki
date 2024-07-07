@@ -12,7 +12,7 @@ This guide outlines the steps to set up a local development environment using Do
 
    - For Linux:
    ```bash
-   curl https://raw.githubusercontent.com/e-Learning-by-SSE/infrastructure-devenv/main/bootstrap/bootstrap.sh | bash -c -- --repo 'https://github.com/nm-self-learning/nm-self-learning' --project selflearn-devenv
+   curl https://raw.githubusercontent.com/e-Learning-by-SSE/infrastructure-devenv/main/bootstrap/bootstrap.sh | bash -s -- --repo 'https://github.com/nm-self-learning/nm-self-learning' --project selflearn-devenv
    ```
 
    - For Windows:
