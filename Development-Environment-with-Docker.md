@@ -8,7 +8,7 @@ This guide outlines the steps to set up a local development environment using Do
    Ensure Docker is installed on your system. Install Visual Studio Code (VSCode) along with the [Dev Container Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers).
 
 2. **Use a Bootstrapper Script**:  
-   The easiest way to set up your environment is by running the bootstrapper script directly in your shell. Note: This will execute code directly in your terminal.
+   The easiest way to set up your environment is by running the bootstrapper script directly in your shell.
 
    - For Linux:
    ```bash
