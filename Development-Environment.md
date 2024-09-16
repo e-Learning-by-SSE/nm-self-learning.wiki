@@ -243,6 +243,10 @@ If you get this message on login attempts, this can have multiple reasons. A com
 
 When this error occurs after you changed your NextAuth ISSUER settings, you may have a trailing slash in your URI which is not allowed. 
 
+**NextAuth: TypeError: "ikm" must be at least one byte in length:**
+
+You forgot to set a NEXTAUTH_SECRET. See the configurations section above.
+
 ## Production
 
 ```bash
