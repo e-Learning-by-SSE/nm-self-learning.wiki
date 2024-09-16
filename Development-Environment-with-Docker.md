@@ -31,7 +31,7 @@ This guide outlines the steps to set up a local development environment using Do
 
 5. **Configure Environment Variables**:  
    Copy `.env.example` to `.env` and change the `DATABASE_URL` from `localhost` to `dev-db`. 
-**Refer to the [Environment Configuration](https://github.com/e-Learning-by-SSE/nm-self-learning/wiki/Development-Environment-with-Docker/Development-Environment#environment-configuration) section for more details. Please note that additional environment variables may need to be configured depending on your specific setup.**
+**In case you encounter any errors, please refer to the [Environment Configuration](Development-Environment#environment-configuration) section for more details. Please note that additional environment variables may need to be configured.**
 
 6. **Configure npm**:  
    Copy `.npmrc.example` to `.npmrc` and add your personal GitHub token to the environment or set it directly in the file.
