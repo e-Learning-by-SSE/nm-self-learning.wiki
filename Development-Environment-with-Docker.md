@@ -13,12 +13,15 @@ This guide outlines the steps to set up a local development environment using Do
    - For Linux:
    ```bash
     curl -o bootstrap.sh https://raw.githubusercontent.com/e-Learning-by-SSE/infrastructure-devenv/main/bootstrap/bootstrap.sh 
+
     bash bootstrap.sh --repo 'https://github.com/e-learning-by-sse/nm-self-learning' --project selflearn-devenv
    ```
+Afterwards you can omit the `--repo` parameter to start the environment.
 
    - For Windows:
    ```powershell
    Invoke-WebRequest -Uri "https://raw.githubusercontent.com/e-Learning-by-SSE/infrastructure-devenv/main/bootstrap/bootstrap.ps1" -OutFile "bootstrap.ps1"
+
    .\bootstrap.ps1 -repo 'https://github.com/e-learning-by-sse/nm-self-learning' -project selflearn-devenv
    ```
 
