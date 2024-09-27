@@ -16,7 +16,7 @@ This guide outlines the steps to set up a local development environment using Do
 
     bash bootstrap.sh --repo 'https://github.com/e-learning-by-sse/nm-self-learning' --project selflearn-devenv
    ```
-Afterwards you can omit the `--repo` parameter to start the environment.
+    Afterwards you can omit the `--repo` parameter to start the environment.
 
    - For Windows:
    ```powershell
