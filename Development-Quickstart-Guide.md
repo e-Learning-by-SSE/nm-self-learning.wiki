@@ -50,3 +50,5 @@ This guide outlines the steps to set up a local development environment using Do
 ## Note
 
 For a more complete explanation of what happens at each stage or how to work with the provided infrastructure, please refer to the [Development Environment Wiki](https://github.com/e-Learning-by-SSE/nm-self-learning/wiki/Development-Environment).
+
+If you encounter errors, in the linked guide is a **troubleshooting section**. 
