@@ -1,4 +1,6 @@
-Here, we explain the tools and setup to develop and run the self-learn platform locally.
+Here we explain the necessary tools, technologies and setup to develop and run the self-learn platform locally.
+
+**If you just want to start with "coding", you may want to visit the development quickstart guide [here](https://github.com/e-Learning-by-SSE/nm-self-learning/wiki/Development-Quickstart-Guide).**
 
 # Table of Contents
 
