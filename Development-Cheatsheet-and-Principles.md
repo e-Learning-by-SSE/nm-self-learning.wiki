@@ -2,4 +2,4 @@
 
 ### REST API
 
-##ä Adding Translations / Locales
+### Adding Translations / Locales
