@@ -1,5 +1,14 @@
 
+## Package and Project Management
 
-### REST API
+### NPM Packages and Updates
+
+### Nx migrations
+
+### Adding a Library
+
+## Coding
+
+### API Routes
 
 ### Adding Translations / Locales
