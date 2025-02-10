@@ -80,7 +80,32 @@ function Component() {
 }
 ```
 
+### React Hotkeys hook
 
+For applying Hotkeys functionality we used react-hotkeys-hook package.
 
+The package has three main functions.
+* useHotkeys: This hook allows us to listen to hotkeys in a declarative way and execute a callback function once the user presses down the given hotkey.
+* useRecordHotkeys: This hook allows you to record a hotkey stroke by the user
+* isHotkeyPressed: This function allows us to check if the user is currently pressing down a key.
 
+An example for isHotkeyPressed
 
+```TypeScript
+import { isHotkeyPressed } from 'react-hotkeys-hook';
+
+function Component() {
+  const [count, setCount] = useState(0);
+
+  const onClick = () => isHotkeyPressed('shift') ? setCount(count - 1) : setCount(count + 1);
+
+  return (
+    <div>
+      <p>The count is: {count}</p>
+      <button onClick={onClick}>Alter the count</button>
+    </div>
+  )
+}
+```
+
+More information and examples are on their website: https://www.npmjs.com/package/react-hotkeys-hook
