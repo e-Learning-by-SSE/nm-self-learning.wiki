@@ -1,18 +1,19 @@
-This page is the starting point for documenting the UI/UX design of the SELF-le@rn platform.
-
-
+Diese Seite dokumentiert grundlegende UI/UX-Designentscheidungen der SELF-le@rn Plattform.
 
 # Aktionen
 
 Zur Manipulation von Inhalten der SELF-le@rn Plattform stehen eine Reihe von Aktionen zur Verfügung:
 
-* **Erstellen**: Eine neue Instanz eines Objekts wird angelegt.
-* **Hinzufügen**: Eine bereits existierende Instanz eines Objekts wird einer Instanz eines anderen Objekts zugeordnet.
-* **Löschen**: Eine bereits existierende Instanz eines Objekts wird dauerhaft gelöscht.
-* **Entfernen**: Die Zuordnung einer bereits existierenden Instanz eines Objekts zu einer Instanz eines anderen Objekts wird aufgelöst. Die entfernte Instanz bleibt bestehen. Lediglich die Zuordnung wird gelöscht.
-* **Bearbeiten**: Die Eigenschaften einer bereits existierenden Instanz eines Objekts wird bearbeitet.
-* **Speichern**: Änderungen an einer Instanz eines Objekts werden gespeichert.
-* **Abbrechen**: Änderungen an einer Instanz eines Objekts werden verworfen und nicht gespeichert.
+|**Aktion**|**Beschreibung**|
+|-|-|
+|**Erstellen**| Eine neue Instanz eines Objekts wird angelegt.|
+|**Hinzufügen**| Eine bereits existierende Instanz eines Objekts wird einer Instanz eines anderen Objekts zugeordnet.|
+|**Löschen**| Eine bereits existierende Instanz eines Objekts wird dauerhaft gelöscht.|
+|**Entfernen**| Die Zuordnung einer bereits existierenden Instanz eines Objekts zu einer Instanz eines anderen Objekts wird aufgelöst. Die entfernte Instanz bleibt bestehen. Lediglich die Zuordnung wird gelöscht.|
+|**Bearbeiten**| Die Eigenschaften einer bereits existierenden Instanz eines Objekts wird bearbeitet.|
+|**Speichern**| Änderungen an einer Instanz eines Objekts werden gespeichert.|
+|**Abbrechen**| Änderungen an einer Instanz eines Objekts werden verworfen und nicht gespeichert.|
+
 
 ## Beispiele
 
@@ -46,34 +47,27 @@ Die Dokumentation liegt hier vor: https://github.com/tailwindlabs/heroicons.
 
 Beinaher jeder Aktion ist ein Icon zugeordnet:
 
-* **Erstellen**: PlusIcon
-* **Hinzufügen**: PlusIcon
-* **Löschen**: TrashIcon
-* **Entfernen**: XMarkIcon
-* **Bearbeiten**: PencilIcon
+| Aktion | Icon        | Bild |
+|--------------|------------|------|
+| **Erstellen**  | PlusIcon   | ![Erstellen](https://github.com/user-attachments/assets/519fa9fc-7706-43f0-b62b-0d222f1c8e38) |
+| **Hinzufügen** | PlusIcon   | ![Hinzufügen](https://github.com/user-attachments/assets/519fa9fc-7706-43f0-b62b-0d222f1c8e38) |
+| **Löschen**    | TrashIcon  | ![Löschen](https://github.com/user-attachments/assets/554abafb-ae58-42ee-a85e-57efa4c44f65) |
+| **Entfernen**  | XMarkIcon  | ![Entfernen](https://github.com/user-attachments/assets/fe1a97bd-5b8c-49f4-902b-a4d2a4640e6b) |
+| **Bearbeiten** | PencilIcon | ![Bearbeiten](https://github.com/user-attachments/assets/ff1aed8c-99c3-45fe-a8fa-50870fa54016) |
 
-![grafik](https://github.com/user-attachments/assets/519fa9fc-7706-43f0-b62b-0d222f1c8e38)
-![grafik](https://github.com/user-attachments/assets/554abafb-ae58-42ee-a85e-57efa4c44f65)
-![grafik](https://github.com/user-attachments/assets/fe1a97bd-5b8c-49f4-902b-a4d2a4640e6b)
-![grafik](https://github.com/user-attachments/assets/ff1aed8c-99c3-45fe-a8fa-50870fa54016)
 
 ## Sonstige
 
-* **Spezialisierungen**: SparklesIcon
-* **Kurse**: Square3Stack3DIcon
-* **Skill**: PuzzlePieceIcon
-* **Profil**: UserIcon (outline variant)
-* **Einstellungen**: AdjustmentsHorizontalIcon
-* **Autorenbereich**: PencilSquareIcon
-* **Logout**: ArrowLeftOnRectangleIcon
+| Bezeichnung       | Icon                         | Bild |
+|------------------|-----------------------------|------|
+| **Spezialisierungen** | SparklesIcon               | ![Spezialisierungen](https://github.com/user-attachments/assets/aa273278-4d56-4cbe-9cf5-557a96b117a1) |
+| **Kurse**         | Square3Stack3DIcon           | ![Kurse](https://github.com/user-attachments/assets/333c617e-de23-43e5-b2b2-d106e5a9c7fa) |
+| **Skill**         | PuzzlePieceIcon              | ![Skill](https://github.com/user-attachments/assets/ee903c57-ee6f-4d4b-9dc5-89abc195b1f2) |
+| **Profil**        | UserIcon (outline variant)   | ![Profil](https://github.com/user-attachments/assets/03d48280-dd31-4a85-a803-8bc8fd115382) |
+| **Einstellungen** | AdjustmentsHorizontalIcon   | ![Einstellungen](https://github.com/user-attachments/assets/7be364e7-6197-48c0-a417-cddf5b940f48) |
+| **Autorenbereich** | PencilSquareIcon            | ![Autorenbereich](https://github.com/user-attachments/assets/9aaa8da4-64fd-476a-b87e-50ce1dd382fa) |
+| **Logout**        | ArrowLeftOnRectangleIcon     | ![Logout](https://github.com/user-attachments/assets/c02e4fdc-fa92-4ab8-97ce-465a932243de) |
 
-![grafik](https://github.com/user-attachments/assets/aa273278-4d56-4cbe-9cf5-557a96b117a1)
-![grafik](https://github.com/user-attachments/assets/333c617e-de23-43e5-b2b2-d106e5a9c7fa)
-![grafik](https://github.com/user-attachments/assets/ee903c57-ee6f-4d4b-9dc5-89abc195b1f2)
-![grafik](https://github.com/user-attachments/assets/03d48280-dd31-4a85-a803-8bc8fd115382)
-![grafik](https://github.com/user-attachments/assets/7be364e7-6197-48c0-a417-cddf5b940f48)
-![grafik](https://github.com/user-attachments/assets/9aaa8da4-64fd-476a-b87e-50ce1dd382fa)
-![grafik](https://github.com/user-attachments/assets/c02e4fdc-fa92-4ab8-97ce-465a932243de)
 
 # Buttons
 
@@ -89,13 +83,11 @@ Die Positionierung von Buttons folgt dem Lesefluss.
 
 **Beispiele:**
 
-![grafik](https://github.com/user-attachments/assets/9bd2cc23-b082-49e2-affd-033b456533c6)
+| Bild | Beschreibung |
+|------|-------------|
+| ![Hinzufügen-Button](https://github.com/user-attachments/assets/9bd2cc23-b082-49e2-affd-033b456533c6) | Ein Hinzufügen-Button. Der Button ist neben der Überschrift "Autoren" platziert. |
+| ![Abbrechen & Speichern Buttons](https://github.com/user-attachments/assets/113f4d38-074d-4356-9d1c-acada0f70549) | Ein Abbrechen- und Speichern-Button. Die Buttons sind unten rechts in einem Dialog platziert. |
 
-Ein Hinzufügen-Button. Der Button ist neben der Überschrift "Autoren" platziert.
-
-![grafik](https://github.com/user-attachments/assets/113f4d38-074d-4356-9d1c-acada0f70549)
-
-Ein Abbrechen und Speichern Button. Die Buttons sind unten rechts in einem Dialog platziert.
 
 ### Benennung und Layout
 
@@ -145,17 +137,12 @@ Im tabellarischen Skilleditor der Skillansicht des Kompetenzerwerbseditors werde
 
 **Beispiel**:
 
-![grafik](https://github.com/user-attachments/assets/f06e1e28-652b-4e3e-b99f-5edd45517359)
+| Bild | Beschreibung |
+|------|-------------|
+| ![Default-Ansicht eines Skills](https://github.com/user-attachments/assets/f06e1e28-652b-4e3e-b99f-5edd45517359) | Default-Ansicht eines Skills, wenn sich der Mauszeiger außerhalb der Tabellenzeile befindet. |
+| ![Hover-Ansicht eines Skills](https://github.com/user-attachments/assets/41b79267-e814-4614-93b8-8c43e7b89c33) | Ansicht eines Skills, wenn sich der Mauszeiger auf der Tabellenzeile befindet. |
+| ![Hover-Ansicht eines Buttons](https://github.com/user-attachments/assets/2986e010-d49d-469c-a3ba-b1e69255f66b) | Ansicht eines Buttons, wenn sich der Mauszeiger auf diesem befindet. |
 
-Default-Ansicht eines Skills, wenn sich der Mauszeiger außerhalb der Tabellenzeile befindet.
-
-![grafik](https://github.com/user-attachments/assets/41b79267-e814-4614-93b8-8c43e7b89c33)
-
-Ansicht eines Skills, wenn sich der Mauszeiger auf der Tabellenzeile befindet.
-
-![grafik](https://github.com/user-attachments/assets/2986e010-d49d-469c-a3ba-b1e69255f66b)
-
-Ansicht eines Buttons, wenn sich der Mauszeiger auf diesem befindet.
 
 # Dialoge
 
