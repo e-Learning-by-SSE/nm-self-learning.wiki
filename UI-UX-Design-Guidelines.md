@@ -85,20 +85,6 @@ Ein Hinzufügen-Button. Der Button ist neben der Überschrift "Autoren" platzier
 
 Ein Abbrechen und Speichern Button. Die Buttons sind unten rechts in einem Dialog platziert.
 
-
-### Gestalt-Prinzipien
-
-Die Positionierung und das Layout der Buttons können mit Hilfe der Gestalt Prinzipien erklärt werden. Untenstehenden wird beschrieben wie die drei Prinzipien Proximity, Common Region und Closure dafür sorgen, dass das XMarkIcon der Entfernen-Aktion korrekt interpretiert wird:
-
-![grafik](https://github.com/user-attachments/assets/d6cda5ae-ad4b-4245-879a-cc172429d47f)
-
-
-* Proximity: The "X" icon is placed very close to the text, making it seem like it belongs to the same group. This suggests that clicking on the "X" will affect the text element.
-* Common Region: The entire element is enclosed within a border, reinforcing that all parts (text and "X") are related.
-* Closure: The border around the text and icon forms a complete unit, further strengthening the perception that they belong together.
-
-Quelle: https://www.interaction-design.org/literature/topics/gestalt-principles
-
 ## Benennung und Layout
 
 Die aufgelistenten Aktionen werden unterschiedlich auf Buttons dargestellt. Die variierenden Bestandteile sind:
@@ -123,9 +109,18 @@ Folgende Gruppen existieren:
 | Speichern  | ja        | nein     | emerald-500     | white                | font-semibold |
 | Abbrechen  | ja        | nein     | white           | black                | font-semibold |
 
-### Weitere Regeln
+## Gestalt-Prinzipien
 
-Kein Plural in Buttons verwenden
+Die Positionierung und das Layout der Buttons können mit Hilfe der Gestalt Prinzipien erklärt werden. Untenstehenden wird beschrieben wie die drei Prinzipien Proximity, Common Region und Closure dafür sorgen, dass das XMarkIcon der Entfernen-Aktion korrekt interpretiert wird:
+
+![grafik](https://github.com/user-attachments/assets/d6cda5ae-ad4b-4245-879a-cc172429d47f)
+
+
+* Proximity: The "X" icon is placed very close to the text, making it seem like it belongs to the same group. This suggests that clicking on the "X" will affect the text element.
+* Common Region: The entire element is enclosed within a border, reinforcing that all parts (text and "X") are related.
+* Closure: The border around the text and icon forms a complete unit, further strengthening the perception that they belong together.
+
+Quelle: https://www.interaction-design.org/literature/topics/gestalt-principles
 
 
 
