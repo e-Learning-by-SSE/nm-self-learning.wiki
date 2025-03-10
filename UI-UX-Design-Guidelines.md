@@ -42,7 +42,7 @@ Die Lerneinheit und der Skill wurden bereits angelegt und werden verändert.
 Wir verwenden heroicons für Icons in der Benutzeroberfläche. Spezifisch verwenden wir die heroicons/react/24/solid Variante. 
 Die Dokumentation liegt hier vor: https://github.com/tailwindlabs/heroicons.
 
-## Aktionen-Icons
+## Aktionen
 
 Beinaher jeder Aktion ist ein Icon zugeordnet:
 
@@ -57,13 +57,21 @@ Beinaher jeder Aktion ist ein Icon zugeordnet:
 ![grafik](https://github.com/user-attachments/assets/fe1a97bd-5b8c-49f4-902b-a4d2a4640e6b)
 ![grafik](https://github.com/user-attachments/assets/ff1aed8c-99c3-45fe-a8fa-50870fa54016)
 
-## Weitere Icons
+## Sonstige
 
 * **Spezialisierungen**: SparklesIcon
 * **Kurse**: Square3Stack3DIcon
+* **Profil**: UserIcon (outline variant)
+* **Einstellungen**: AdjustmentsHorizontalIcon
+* **Autorenbereich**: PencilSquareIcon
+* **Logout**: ArrowLeftOnRectangleIcon
 
 ![grafik](https://github.com/user-attachments/assets/aa273278-4d56-4cbe-9cf5-557a96b117a1)
 ![grafik](https://github.com/user-attachments/assets/333c617e-de23-43e5-b2b2-d106e5a9c7fa)
+![grafik](https://github.com/user-attachments/assets/03d48280-dd31-4a85-a803-8bc8fd115382)
+![grafik](https://github.com/user-attachments/assets/7be364e7-6197-48c0-a417-cddf5b940f48)
+![grafik](https://github.com/user-attachments/assets/9aaa8da4-64fd-476a-b87e-50ce1dd382fa)
+![grafik](https://github.com/user-attachments/assets/c02e4fdc-fa92-4ab8-97ce-465a932243de)
 
 # Buttons
 
@@ -121,6 +129,8 @@ Die Positionierung und das Layout der Buttons können mit Hilfe der Gestalt Prin
 * **Closure**: The border around the text and icon forms a complete unit, further strengthening the perception that they belong together.
 
 Quelle: https://www.interaction-design.org/literature/topics/gestalt-principles
+
+# Dialoge
 
 
 
