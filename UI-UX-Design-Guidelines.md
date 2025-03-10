@@ -78,6 +78,13 @@ Beinaher jeder Aktion ist ein Icon zugeordnet:
 
 # Buttons
 
+Unterhalb wird zwischen Full Buttons und Hover Buttons differenziert:
+
+|Buttontyp|Beschreibung|
+|-|-|
+|**Full Button**|Dauerhaft auf der Seite sichtbar.|
+|**Hover Button**|Erscheinen beim hovern über einen bestimmten Bereich der Benutzeroberfläche.|
+
 ## Full Buttons
 
 ### Positionierung
