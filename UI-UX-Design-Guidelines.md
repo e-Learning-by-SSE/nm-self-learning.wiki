@@ -74,6 +74,7 @@ Beinaher jeder Aktion ist ein Icon zugeordnet:
 | **Einstellungen** | AdjustmentsHorizontalIcon   | ![Einstellungen](https://github.com/user-attachments/assets/7be364e7-6197-48c0-a417-cddf5b940f48) |
 | **Autorenbereich** | PencilSquareIcon            | ![Autorenbereich](https://github.com/user-attachments/assets/9aaa8da4-64fd-476a-b87e-50ce1dd382fa) |
 | **Logout**        | ArrowLeftOnRectangleIcon     | ![Logout](https://github.com/user-attachments/assets/c02e4fdc-fa92-4ab8-97ce-465a932243de) |
+| **Hochgeladene Dateien** | CloudArrowDownIcon |![Dateien](https://github.com/user-attachments/assets/f2a7d5d4-5a65-4544-a35c-16710d2cc97a) |
 
 
 # Buttons
