@@ -1,3 +1,125 @@
 # SELF-learn Design Guidelines
 
-This page is the starting point for documenting the UI/UX design of the SELF-le@rn platform. 
+This page is the starting point for documenting the UI/UX design of the SELF-le@rn platform.
+
+# Icons
+
+Wir verwenden heroicons für Icons in der Benutzeroberfläche. Spezifisch verwenden wir die heroicons/react/24/solid Variante. 
+Die Dokumentation liegt hier vor: https://github.com/tailwindlabs/heroicons.
+
+# Aktionen
+
+Zur Manipulation von Inhalten der SELF-le@rn Plattform stehen eine Reihe von Aktionen zur Verfügung:
+
+* **Erstellen**: Eine neue Instanz eines Objekts wird angelegt.
+* **Hinzufügen**: Eine bereits existierende Instanz eines Objekts wird einer Instanz eines anderen Objekts zugeordnet.
+* **Löschen**: Eine bereits existierende Instanz eines Objekts wird dauerhaft gelöscht.
+* **Entfernen**: Die Zuordnung einer bereits existierenden Instanz eines Objekts zu einer Instanz eines anderen Objekts wird aufgelöst. Die entfernte Instanz bleibt bestehen. Lediglich die Zuordnung wird gelöscht.
+* **Bearbeiten**: Die Eigenschaften einer bereits existierenden Instanz eines Objekts wird bearbeitet.
+* **Speichern**: Änderungen an einer Instanz eines Objekts werden gespeichert.
+* **Abbrechen**: Änderungen an einer Instanz eines Objekts werden verworfen und nicht gespeichert.
+
+## Beispiele
+
+Hinzufügen:
+
+* Ein Skill wird den vermittelten Skills einer Lerneinheit hinzugefügt.
+* Ein Modul wird einer Lerneinheit hinzugefügt um ein Verbundmodul zu bilden.
+
+Der Skill und das Modul existierten bereits im Voraus.
+
+Entfernen:
+
+* Ein vermittelter Skill einer Lerneinheit wird entfernt.
+* Die Lizenz einer Lerneinheit wird entfernt.
+
+Der Skill und die Lizenz bleiben weiterhin bestehen.
+
+Bearbeiten:
+
+* Die Eigenschaften einer Lerneinheit werden bearbeitet.
+* Die Eigenschaften eines Skills werden bearbeitet.
+
+Die Lerneinheit und der Skill wurden bereits angelegt und werden verändert.
+
+## Aktionen-Icons
+
+Beinaher jeder Aktion ist ein Icon zugeordnet:
+
+* **Erstellen**: PlusIcon
+* **Hinzufügen**: PlusIcon
+* **Löschen**: TrashIcon
+* **Entfernen**: XMarkIcon
+* **Bearbeiten**: PencilIcon
+
+![grafik](https://github.com/user-attachments/assets/519fa9fc-7706-43f0-b62b-0d222f1c8e38)
+![grafik](https://github.com/user-attachments/assets/554abafb-ae58-42ee-a85e-57efa4c44f65)
+![grafik](https://github.com/user-attachments/assets/fe1a97bd-5b8c-49f4-902b-a4d2a4640e6b)
+![grafik](https://github.com/user-attachments/assets/ff1aed8c-99c3-45fe-a8fa-50870fa54016)
+
+
+# Buttons
+
+## Positionierung
+
+Die Positionierung von Buttons folgt dem Lesefluss.
+
+* Buttons für Erstellen-Aktionen müssen oben rechts neben der Überschrift, welche angibt welches Objekt (z.B. Lerneinheit) angelegt wird, positioniert werden.
+* Buttons für Abbrechen und Speichern-Aktionen müssen in der unteren rechten Ecke des Dialogs / des Fensters positioniert werden.
+* Buttons zum Bearbeiten und Löschen von angelegten Objekten müssen rechts neben dem Namen des Objekts positioniert werden. Der Name und das Löschen-Icon müssen sichtbar räumlich gruppiert sein um den Zusammenhang zu etablieren. 
+
+**Beispiele:**
+
+![grafik](https://github.com/user-attachments/assets/9bd2cc23-b082-49e2-affd-033b456533c6)
+
+Ein Hinzufügen-Button. Der Button ist neben der Überschrift "Autoren" platziert.
+
+![grafik](https://github.com/user-attachments/assets/113f4d38-074d-4356-9d1c-acada0f70549)
+
+Ein Abbrechen und Speichern Button. Die Buttons sind unten rechts in einem Dialog platziert.
+
+
+### Gestalt-Prinzipien
+
+Die Positionierung und das Layout der Buttons können mit Hilfe der Gestalt Prinzipien erklärt werden. Untenstehenden wird beschrieben wie die drei Prinzipien Proximity, Common Region und Closure dafür sorgen, dass das XMarkIcon der Entfernen-Aktion korrekt interpretiert wird:
+
+![grafik](https://github.com/user-attachments/assets/d6cda5ae-ad4b-4245-879a-cc172429d47f)
+
+
+* Proximity: The "X" icon is placed very close to the text, making it seem like it belongs to the same group. This suggests that clicking on the "X" will affect the text element.
+* Common Region: The entire element is enclosed within a border, reinforcing that all parts (text and "X") are related.
+* Closure: The border around the text and icon forms a complete unit, further strengthening the perception that they belong together.
+
+Quelle: https://www.interaction-design.org/literature/topics/gestalt-principles
+
+## Benennung und Layout
+
+Die aufgelistenten Aktionen werden unterschiedlich auf Buttons dargestellt. Die variierenden Bestandteile sind:
+
+* Farbe des Buttons
+* Einbindung eines Icons
+* Einbindung der Aktions-Bezeichnung
+
+Folgende Gruppen existieren:
+
+* Buttons für Erstellen- und Hinzufügen-Aktionen beinhalten Icon und Namen der Aktion.
+* Buttons für Bearbeiten- und Löschen-Aktionen beinhalten lediglich das Icon ohne Namen der Aktion.
+* Buttons für Speichern-Aktionen beinhalten lediglich den Namen der Aktion ohne ein Icon.
+
+| **Aktion** | **Titel** | **Icon** | **Hintergrund** | **Schrift und Icon** | **Font**      |
+|------------|:---------:|----------|-----------------|----------------------|---------------|
+| Erstellen  | ja        | ja       | emerald-500     | white                | font-semibold |
+| Hinzufügen | ja        | ja       | emerald-500     | white                | font-semibold |
+| Löschen    | nein      | ja       | red             | white                | /             |
+| Entfernen  | nein      | ja       | white           | black                | /             |
+| Bearbeiten | nein      | ja       | white           | black                | /             |
+| Speichern  | ja        | nein     | emerald-500     | white                | font-semibold |
+| Abbrechen  | ja        | nein     | white           | black                | font-semibold |
+
+### Weitere Regeln
+
+Kein Plural in Buttons verwenden
+
+
+
+
