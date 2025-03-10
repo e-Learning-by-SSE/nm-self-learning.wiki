@@ -116,9 +116,9 @@ Die Positionierung und das Layout der Buttons können mit Hilfe der Gestalt Prin
 ![grafik](https://github.com/user-attachments/assets/d6cda5ae-ad4b-4245-879a-cc172429d47f)
 
 
-* Proximity: The "X" icon is placed very close to the text, making it seem like it belongs to the same group. This suggests that clicking on the "X" will affect the text element.
-* Common Region: The entire element is enclosed within a border, reinforcing that all parts (text and "X") are related.
-* Closure: The border around the text and icon forms a complete unit, further strengthening the perception that they belong together.
+* **Proximity**: The "X" icon is placed very close to the text, making it seem like it belongs to the same group. This suggests that clicking on the "X" will affect the text element.
+* **Common Region**: The entire element is enclosed within a border, reinforcing that all parts (text and "X") are related.
+* **Closure**: The border around the text and icon forms a complete unit, further strengthening the perception that they belong together.
 
 Quelle: https://www.interaction-design.org/literature/topics/gestalt-principles
 
