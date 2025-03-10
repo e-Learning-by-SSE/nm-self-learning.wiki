@@ -1,9 +1,6 @@
 This page is the starting point for documenting the UI/UX design of the SELF-le@rn platform.
 
-# Icons
 
-Wir verwenden heroicons für Icons in der Benutzeroberfläche. Spezifisch verwenden wir die heroicons/react/24/solid Variante. 
-Die Dokumentation liegt hier vor: https://github.com/tailwindlabs/heroicons.
 
 # Aktionen
 
@@ -40,6 +37,11 @@ Bearbeiten:
 
 Die Lerneinheit und der Skill wurden bereits angelegt und werden verändert.
 
+# Icons
+
+Wir verwenden heroicons für Icons in der Benutzeroberfläche. Spezifisch verwenden wir die heroicons/react/24/solid Variante. 
+Die Dokumentation liegt hier vor: https://github.com/tailwindlabs/heroicons.
+
 ## Aktionen-Icons
 
 Beinaher jeder Aktion ist ein Icon zugeordnet:
@@ -55,6 +57,13 @@ Beinaher jeder Aktion ist ein Icon zugeordnet:
 ![grafik](https://github.com/user-attachments/assets/fe1a97bd-5b8c-49f4-902b-a4d2a4640e6b)
 ![grafik](https://github.com/user-attachments/assets/ff1aed8c-99c3-45fe-a8fa-50870fa54016)
 
+## Weitere Icons
+
+* **Spezialisierungen**: SparklesIcon
+* **Kurse**: Square3Stack3DIcon
+
+![grafik](https://github.com/user-attachments/assets/aa273278-4d56-4cbe-9cf5-557a96b117a1)
+![grafik](https://github.com/user-attachments/assets/333c617e-de23-43e5-b2b2-d106e5a9c7fa)
 
 # Buttons
 
