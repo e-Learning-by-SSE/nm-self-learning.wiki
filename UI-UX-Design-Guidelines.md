@@ -127,6 +127,16 @@ Folgende Gruppen existieren:
 | Speichern  | ja        | nein     | emerald-500     | white                | font-semibold |
 | Abbrechen  | ja        | nein     | white           | black                | font-semibold |
 
+**Beispiele**:
+
+| **Aktion**| **Bild**|
+|------------|------|
+| **Speichern**  | ![Speichern](https://github.com/user-attachments/assets/36ce24f5-83a3-40d6-8bab-7ce74ab6a81d) |
+| **Abbrechen**  | ![Abbrechen](https://github.com/user-attachments/assets/ef44535e-9751-4080-9cdf-2590d864dd14) |
+| **Hinzufügen** | ![Hinzufügen](https://github.com/user-attachments/assets/4d719b49-22e5-4c6d-b75c-3c22a0f44dad) |
+| **Entfernen**  | ![Entfernen](https://github.com/user-attachments/assets/77db5b13-c880-4701-95ae-c9ddb47a39d2) |
+| **Bearbeiten** | ![Bearbeiten](https://github.com/user-attachments/assets/6ac1cbc1-80ce-4064-962c-428328b8e45e) |
+
 ### Weitere Regeln
 
 * Singular verwenden (z.B. Skillkarte anstatt Skillkarten)
