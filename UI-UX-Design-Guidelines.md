@@ -14,8 +14,7 @@ Zur Manipulation von Inhalten der SELF-le@rn Plattform stehen eine Reihe von Akt
 |**Speichern**| Änderungen an einer Instanz eines Objekts werden gespeichert.|
 |**Abbrechen**| Änderungen an einer Instanz eines Objekts werden verworfen und nicht gespeichert.|
 
-
-## Beispiele
+**Beispiele**:
 
 Hinzufügen:
 
