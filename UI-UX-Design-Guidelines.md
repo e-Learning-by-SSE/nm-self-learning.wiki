@@ -143,6 +143,8 @@ Quelle: https://www.interaction-design.org/literature/topics/gestalt-principles
 
 Im tabellarischen Skilleditor der Skillansicht des Kompetenzerwerbseditors werden Aktions-Buttons aus Platzgründen anders dargestellt. Buttons für die Aktionen Erstellen, Bearbeiten und Löschen erscheinen erst beim Hovern über eine Tabellenzeile. Dabei werden lediglich die Icons verwendet. Beim Hovern über diese Icons werden diese in emerald-500 umgefärbt.
 
+**Beispiel**:
+
 ![grafik](https://github.com/user-attachments/assets/f06e1e28-652b-4e3e-b99f-5edd45517359)
 
 Default-Ansicht eines Skills, wenn sich der Mauszeiger außerhalb der Tabellenzeile befindet.
