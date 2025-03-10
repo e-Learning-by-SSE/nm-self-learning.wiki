@@ -172,6 +172,10 @@ Im tabellarischen Skilleditor der Skillansicht des Kompetenzerwerbseditors werde
 
 # Dialoge
 
+## Markdown-Editor
+
+****
+
 ## Regeln
 
 * Maximal ein Dialog gleichzeitig (keine Dialog-Stacks)
