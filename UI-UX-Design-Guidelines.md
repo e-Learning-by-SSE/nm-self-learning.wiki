@@ -54,7 +54,7 @@ Die Dokumentation liegt hier vor: https://github.com/tailwindlabs/heroicons.
 
 Beinaher jeder Aktion ist ein Icon zugeordnet:
 
-| Aktion | Icon        | Bild |
+| **Aktion**| **Icon**| **Bild**|
 |--------------|------------|------|
 | **Erstellen**  | PlusIcon   | ![Erstellen](https://github.com/user-attachments/assets/519fa9fc-7706-43f0-b62b-0d222f1c8e38) |
 | **Hinzufügen** | PlusIcon   | ![Hinzufügen](https://github.com/user-attachments/assets/519fa9fc-7706-43f0-b62b-0d222f1c8e38) |
@@ -65,7 +65,7 @@ Beinaher jeder Aktion ist ein Icon zugeordnet:
 
 ## Sonstige
 
-| Bezeichnung       | Icon                         | Bild |
+| **Bezeichnung**| **Icon**| **Bild**|
 |------------------|-----------------------------|------|
 | **Spezialisierungen** | SparklesIcon               | ![Spezialisierungen](https://github.com/user-attachments/assets/aa273278-4d56-4cbe-9cf5-557a96b117a1) |
 | **Kurse**         | Square3Stack3DIcon           | ![Kurse](https://github.com/user-attachments/assets/333c617e-de23-43e5-b2b2-d106e5a9c7fa) |
@@ -80,7 +80,7 @@ Beinaher jeder Aktion ist ein Icon zugeordnet:
 
 Unterhalb wird zwischen Full Buttons und Hover Buttons differenziert:
 
-|Buttontyp|Beschreibung|
+|**Buttontyp**|**Beschreibung**|
 |-|-|
 |**Full Button**|Dauerhaft auf der Seite sichtbar.|
 |**Hover Button**|Erscheinen beim hovern über einen bestimmten Bereich der Benutzeroberfläche.|
@@ -97,7 +97,7 @@ Die Positionierung von Buttons folgt dem Lesefluss.
 
 **Beispiele:**
 
-| Bild | Beschreibung |
+| **Bild**| **Beschreibung**|
 |------|-------------|
 | ![Hinzufügen-Button](https://github.com/user-attachments/assets/9bd2cc23-b082-49e2-affd-033b456533c6) | Ein Hinzufügen-Button. Der Button ist neben der Überschrift "Autoren" platziert. |
 | ![Abbrechen & Speichern Buttons](https://github.com/user-attachments/assets/113f4d38-074d-4356-9d1c-acada0f70549) | Ein Abbrechen- und Speichern-Button. Die Buttons sind unten rechts in einem Dialog platziert. |
@@ -151,7 +151,7 @@ Im tabellarischen Skilleditor der Skillansicht des Kompetenzerwerbseditors werde
 
 **Beispiel**:
 
-| Bild | Beschreibung |
+| **Bild**| **Beschreibung**|
 |------|-------------|
 | ![Default-Ansicht eines Skills](https://github.com/user-attachments/assets/f06e1e28-652b-4e3e-b99f-5edd45517359) | Default-Ansicht eines Skills, wenn sich der Mauszeiger außerhalb der Tabellenzeile befindet. |
 | ![Hover-Ansicht eines Skills](https://github.com/user-attachments/assets/41b79267-e814-4614-93b8-8c43e7b89c33) | Ansicht eines Skills, wenn sich der Mauszeiger auf der Tabellenzeile befindet. |
