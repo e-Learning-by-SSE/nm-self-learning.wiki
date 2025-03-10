@@ -1,5 +1,13 @@
 Diese Seite dokumentiert grundlegende UI/UX-Designentscheidungen der SELF-le@rn Plattform.
 
+# Farben
+
+|**Farbbezeichnung**|**Bild**|**Einsatz**|
+|-|-|-|
+|emerald-500|![grafik](https://github.com/user-attachments/assets/cc56e3a0-eb35-4494-a5cb-ac1e288869f6)|Buttons|
+
+
+
 # Aktionen
 
 Zur Manipulation von Inhalten der SELF-le@rn Plattform stehen eine Reihe von Aktionen zur Verfügung:
