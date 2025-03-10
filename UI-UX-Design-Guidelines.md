@@ -117,6 +117,11 @@ Folgende Gruppen existieren:
 | Speichern  | ja        | nein     | emerald-500     | white                | font-semibold |
 | Abbrechen  | ja        | nein     | white           | black                | font-semibold |
 
+## Weitere Regeln
+
+* Singular verwenden (z.B. Skillkarte anstatt Skillkarten)
+* Keine Synonyme verwenden (z.B. Anlegen anstatt Erstellen)
+
 ## Gestalt-Prinzipien
 
 Die Positionierung und das Layout der Buttons können mit Hilfe der Gestalt Prinzipien erklärt werden. Untenstehenden wird beschrieben wie die drei Prinzipien Proximity, Common Region und Closure dafür sorgen, dass das XMarkIcon der Entfernen-Aktion korrekt interpretiert wird:
@@ -132,6 +137,8 @@ Quelle: https://www.interaction-design.org/literature/topics/gestalt-principles
 
 # Dialoge
 
+## Regeln
 
+* Maximal ein Dialog gleichzeitig (keine Dialog-Stacks)
 
 
