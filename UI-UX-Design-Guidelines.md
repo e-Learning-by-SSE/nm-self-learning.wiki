@@ -57,7 +57,6 @@ Beinaher jeder Aktion ist ein Icon zugeordnet:
 
 | **Aktion**| **Icon**| **Bild**|
 |--------------|------------|------|
-| **Erstellen**  | PlusIcon   | ![Erstellen](https://github.com/user-attachments/assets/519fa9fc-7706-43f0-b62b-0d222f1c8e38) |
 | **Hinzufügen** | PlusIcon   | ![Hinzufügen](https://github.com/user-attachments/assets/519fa9fc-7706-43f0-b62b-0d222f1c8e38) |
 | **Löschen**    | TrashIcon  | ![Löschen](https://github.com/user-attachments/assets/554abafb-ae58-42ee-a85e-57efa4c44f65) |
 | **Entfernen**  | XMarkIcon  | ![Entfernen](https://github.com/user-attachments/assets/fe1a97bd-5b8c-49f4-902b-a4d2a4640e6b) |
@@ -118,15 +117,15 @@ Folgende Gruppen existieren:
 * Buttons für Bearbeiten- und Löschen-Aktionen beinhalten lediglich das Icon ohne Namen der Aktion.
 * Buttons für Speichern-Aktionen beinhalten lediglich den Namen der Aktion ohne ein Icon.
 
-| **Aktion** | **Titel** | **Icon** | **Hintergrund** | **Schrift und Icon** | **Font**      |
-|------------|:---------:|----------|-----------------|----------------------|---------------|
-| Erstellen  | ja        | ja       | emerald-500     | white                | font-semibold |
-| Hinzufügen | ja        | ja       | emerald-500     | white                | font-semibold |
-| Löschen    | nein      | ja       | red             | white                | /             |
-| Entfernen  | nein      | ja       | white           | black                | /             |
-| Bearbeiten | nein      | ja       | white           | black                | /             |
-| Speichern  | ja        | nein     | emerald-500     | white                | font-semibold |
-| Abbrechen  | ja        | nein     | white           | black                | font-semibold |
+| **Aktion** | **Objektbezeichnung** | **Aktionsbezeichnung** | **Icon** | **Hintergrund** | **Schrift und Icon** | **Font** |
+|---|---|---|---|---|---|---|
+| Erstellen | ja | ja | nein| emerald-500 | white | font-semibold |
+| Hinzufügen | nein | ja | ja | emerald-500 | white | font-semibold |
+| Löschen | nein | nein | ja | red | white | / |
+| Entfernen | nein | nein | ja | white | black | / |
+| Bearbeiten | nein | nein | ja | white | black | / |
+| Speichern | nein | ja | nein | emerald-500 | white | font-semibold |
+| Abbrechen | nein | ja | nein | white | black | font-semibold |
 
 **Beispiele**:
 
@@ -137,9 +136,8 @@ Folgende Gruppen existieren:
 | **Hinzufügen** | ![Hinzufügen](https://github.com/user-attachments/assets/4d719b49-22e5-4c6d-b75c-3c22a0f44dad) |
 | **Entfernen**  | ![Entfernen](https://github.com/user-attachments/assets/77db5b13-c880-4701-95ae-c9ddb47a39d2) |
 | **Bearbeiten** | ![Bearbeiten](https://github.com/user-attachments/assets/6ac1cbc1-80ce-4064-962c-428328b8e45e) |
-
-
-
+| **Löschen** | ![Löschen](https://github.com/user-attachments/assets/1f5c6f08-ac13-4295-977a-844902edd13d) |
+| **Erstellen** | ![Erstellen](https://github.com/user-attachments/assets/784d5058-e506-478f-937c-c0be7956dc44) |
 
 ### Weitere Regeln
 
