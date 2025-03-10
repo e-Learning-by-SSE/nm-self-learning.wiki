@@ -61,6 +61,7 @@ Beinaher jeder Aktion ist ein Icon zugeordnet:
 
 * **Spezialisierungen**: SparklesIcon
 * **Kurse**: Square3Stack3DIcon
+* **Skill**: PuzzlePieceIcon
 * **Profil**: UserIcon (outline variant)
 * **Einstellungen**: AdjustmentsHorizontalIcon
 * **Autorenbereich**: PencilSquareIcon
@@ -68,6 +69,7 @@ Beinaher jeder Aktion ist ein Icon zugeordnet:
 
 ![grafik](https://github.com/user-attachments/assets/aa273278-4d56-4cbe-9cf5-557a96b117a1)
 ![grafik](https://github.com/user-attachments/assets/333c617e-de23-43e5-b2b2-d106e5a9c7fa)
+![grafik](https://github.com/user-attachments/assets/ee903c57-ee6f-4d4b-9dc5-89abc195b1f2)
 ![grafik](https://github.com/user-attachments/assets/03d48280-dd31-4a85-a803-8bc8fd115382)
 ![grafik](https://github.com/user-attachments/assets/7be364e7-6197-48c0-a417-cddf5b940f48)
 ![grafik](https://github.com/user-attachments/assets/9aaa8da4-64fd-476a-b87e-50ce1dd382fa)
@@ -75,7 +77,9 @@ Beinaher jeder Aktion ist ein Icon zugeordnet:
 
 # Buttons
 
-## Positionierung
+## Full Buttons
+
+### Positionierung
 
 Die Positionierung von Buttons folgt dem Lesefluss.
 
@@ -93,7 +97,7 @@ Ein Hinzufügen-Button. Der Button ist neben der Überschrift "Autoren" platzier
 
 Ein Abbrechen und Speichern Button. Die Buttons sind unten rechts in einem Dialog platziert.
 
-## Benennung und Layout
+### Benennung und Layout
 
 Die aufgelistenten Aktionen werden unterschiedlich auf Buttons dargestellt. Die variierenden Bestandteile sind:
 
@@ -117,12 +121,12 @@ Folgende Gruppen existieren:
 | Speichern  | ja        | nein     | emerald-500     | white                | font-semibold |
 | Abbrechen  | ja        | nein     | white           | black                | font-semibold |
 
-## Weitere Regeln
+### Weitere Regeln
 
 * Singular verwenden (z.B. Skillkarte anstatt Skillkarten)
 * Keine Synonyme verwenden (z.B. Anlegen anstatt Erstellen)
 
-## Gestalt-Prinzipien
+### Gestalt-Prinzipien
 
 Die Positionierung und das Layout der Buttons können mit Hilfe der Gestalt Prinzipien erklärt werden. Untenstehenden wird beschrieben wie die drei Prinzipien Proximity, Common Region und Closure dafür sorgen, dass das XMarkIcon der Entfernen-Aktion korrekt interpretiert wird:
 
@@ -134,6 +138,22 @@ Die Positionierung und das Layout der Buttons können mit Hilfe der Gestalt Prin
 * **Closure**: The border around the text and icon forms a complete unit, further strengthening the perception that they belong together.
 
 Quelle: https://www.interaction-design.org/literature/topics/gestalt-principles
+
+## Hover Buttons
+
+Im tabellarischen Skilleditor der Skillansicht des Kompetenzerwerbseditors werden Aktions-Buttons aus Platzgründen anders dargestellt. Buttons für die Aktionen Erstellen, Bearbeiten und Löschen erscheinen erst beim Hovern über eine Tabellenzeile. Dabei werden lediglich die Icons verwendet. Beim Hovern über diese Icons werden diese in emerald-500 umgefärbt.
+
+![grafik](https://github.com/user-attachments/assets/f06e1e28-652b-4e3e-b99f-5edd45517359)
+
+Default-Ansicht eines Skills, wenn sich der Mauszeiger außerhalb der Tabellenzeile befindet.
+
+![grafik](https://github.com/user-attachments/assets/41b79267-e814-4614-93b8-8c43e7b89c33)
+
+Ansicht eines Skills, wenn sich der Mauszeiger auf der Tabellenzeile befindet.
+
+![grafik](https://github.com/user-attachments/assets/2986e010-d49d-469c-a3ba-b1e69255f66b)
+
+Ansicht eines Buttons, wenn sich der Mauszeiger auf diesem befindet.
 
 # Dialoge
 
