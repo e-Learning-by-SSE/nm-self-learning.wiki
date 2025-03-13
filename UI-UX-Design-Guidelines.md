@@ -94,6 +94,7 @@ Die Positionierung von Buttons folgt dem Lesefluss.
 
 * Buttons für Erstellen-Aktionen müssen oben rechts neben der Überschrift, welche angibt welches Objekt (z.B. Lerneinheit) angelegt wird, positioniert werden.
 * Buttons für Abbrechen und Speichern-Aktionen müssen in der unteren rechten Ecke des Dialogs / des Fensters positioniert werden.
+    * Der Speichern Button sollte links neben dem Abbrechen Button sein
 * Buttons zum Bearbeiten und Löschen von angelegten Objekten müssen rechts neben dem Namen des Objekts positioniert werden. Der Name und das Löschen-Icon müssen sichtbar räumlich gruppiert sein um den Zusammenhang zu etablieren. 
 
 **Beispiele:**
