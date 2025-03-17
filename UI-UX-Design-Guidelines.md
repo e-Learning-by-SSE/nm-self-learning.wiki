@@ -108,7 +108,7 @@ Inhalt
 - Erstellen: Objektbezeichnung + Aktionsbezeichnung (z.B. Kurs erstellen)
 - Speichern, Hochladen: Nur Aktionsbezeichnung
 
-![grafik](https://github.com/user-attachments/assets/a21b2ad9-ee92-4c09-9381-32509e35af33)
+![Bildschirmfoto am 2025-03-17 um 16 47 55](https://github.com/user-attachments/assets/4558eda4-ce06-41dc-9905-40d13196caa8)
 
 ### Ergänzungs-Buttons
 - **Anwendung**: Hinzufügen (von bestehenden Objekten)
@@ -118,7 +118,8 @@ Inhalt
 - **Position**: Konsistent rechts neben der Überschrift, welche angibt, welches Objekt (z.B. Lerneinheit) hinzugefügt wird
 - **Beschreibung**: Diese Aktionen erweitern bestehende Strukturen, sind wichtig aber weniger kritisch als primäre Handlungen
 
-![grafik](https://github.com/user-attachments/assets/f4bea2ab-9174-4df0-ae9d-bc3b5e1ddd7e)
+![Bildschirmfoto am 2025-03-17 um 16 48 07](https://github.com/user-attachments/assets/7a854723-5ab5-4e90-874c-47355fab5601)
+
 
 ### Modifikations-Buttons
 - **Anwendung**: Bearbeiten
@@ -127,7 +128,7 @@ Inhalt
 - **Position**: Konsistent rechts neben der Überschrift, welche angibt, welches Objekt (z.B. Lerneinheit) bearbeitet wird
 - **Beschreibung**: Diese Aktionen leiten Änderungsprozesse ein, sollen visuell präsent aber nicht dominant sein
 
-![grafik](https://github.com/user-attachments/assets/6e1f9751-fe0d-4591-acce-0cf534673803)
+![Bildschirmfoto am 2025-03-17 um 16 48 11](https://github.com/user-attachments/assets/9e6512bb-031f-4885-a4c5-c4337a0dcc51)
 
 ### Navigation und Darstellung
 - **Anwendung**: Mehr anzeigen, Ein-/Ausklappen
@@ -135,7 +136,7 @@ Inhalt
 - **Inhalt**: Je nach Kontext Icon oder Text oder beides
 - **Beschreibung**: Diese Aktionen verändern nur die Darstellung, nicht die Daten selbst
 
-![grafik](https://github.com/user-attachments/assets/71ccf708-b2c8-4c58-b5eb-8061c6d0a9c9)
+![Bildschirmfoto am 2025-03-17 um 16 48 16](https://github.com/user-attachments/assets/3569ba9e-1744-4522-bc13-4a9a607a6ce8)
 
 ### Rücknahme-Buttons
 - **Abbrechen von Prozessen**
@@ -160,7 +161,7 @@ Inhalt
   - **Position**: Konsistent in der oberen rechten Ecke des Dialogs
   - **Beschreibung**: Durch die konsistente Positionierung wird die Bedeutung "Schließen" klar
 
-![grafik](https://github.com/user-attachments/assets/2c7a3e58-dc27-44e9-b74b-a872e6eb40f9)
+![Bildschirmfoto am 2025-03-17 um 16 48 21](https://github.com/user-attachments/assets/bc024b68-f1e5-4389-a68b-f54c5a7b7841)
 
 ### Lösch-Buttons
 - **Anwendung**: Löschen
@@ -169,7 +170,7 @@ Inhalt
 - **Position**: Konsistent rechts neben dem zu entfernenden Element
 - **Beschreibung**: Diese Aktionen entfernen Daten permanent und sollten besonders gekennzeichnet sein
 
-![grafik](https://github.com/user-attachments/assets/8934e09e-c54f-4a4e-ab29-269c3a0b634c)
+![Bildschirmfoto am 2025-03-17 um 16 48 25](https://github.com/user-attachments/assets/5d24e862-42e4-4338-9506-6e771cf1f526)
 
 ## Zusammenfassung der visuellen Hierarchie
 
