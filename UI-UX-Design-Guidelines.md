@@ -92,86 +92,101 @@ Unterhalb wird zwischen Full Buttons und Hover Buttons differenziert:
 
 ## Full Buttons
 
-### Positionierung
+### Handlungskritische Buttons
+- **Anwendung**: Erstellen, Speichern, Hochladen
+- **Gestaltung**: Voller grüner Hintergrund (emerald-500) mit weißer Schrift
+- **Typografie**: Halbfett (font-semibold)
+- **Position**: s.u.
+- **Inhalt**: s.u.
+- **Beschreibung**: Diese Aktionen schließen wichtige Prozesse ab, starten neue Objekte oder fügen signifikante neue Inhalte hinzu
 
-Die Positionierung von Buttons folgt dem Lesefluss.
+Position
+- Erstellen: Rechts neben der Überschrift, welche angibt, welches Objekt (z.B. Lerneinheit) angelegt wird.
+- Speichern: In der unteren rechten Ecke des Dialogs / des Fensters.
 
-* Buttons für Erstellen-Aktionen müssen oben rechts neben der Überschrift, welche angibt welches Objekt (z.B. Lerneinheit) angelegt wird, positioniert werden.
-* Buttons für Abbrechen und Speichern-Aktionen müssen in der unteren rechten Ecke des Dialogs / des Fensters positioniert werden.
-    * Der Speichern Button sollte links neben dem Abbrechen Button sein
-* Buttons zum Bearbeiten und Löschen von angelegten Objekten müssen rechts neben dem Namen des Objekts positioniert werden. Der Name und das Löschen-Icon müssen sichtbar räumlich gruppiert sein um den Zusammenhang zu etablieren. 
+Inhalt
+- Erstellen: Objektbezeichnung + Aktionsbezeichnung (z.B. Kurs erstellen)
+- Speichern, Hochladen: Nur Aktionsbezeichnung
 
-**Beispiele:**
+![grafik](https://github.com/user-attachments/assets/a21b2ad9-ee92-4c09-9381-32509e35af33)
 
-| **Bild**| **Beschreibung**|
-|------|-------------|
-| ![Hinzufügen-Button](https://github.com/user-attachments/assets/9bd2cc23-b082-49e2-affd-033b456533c6) | Ein Hinzufügen-Button. Der Button ist neben der Überschrift "Autoren" platziert. |
-| ![Abbrechen & Speichern Buttons](https://github.com/user-attachments/assets/113f4d38-074d-4356-9d1c-acada0f70549) | Ein Abbrechen- und Speichern-Button. Die Buttons sind unten rechts in einem Dialog platziert. |
+### Ergänzungs-Buttons
+- **Anwendung**: Hinzufügen (von bestehenden Objekten)
+- **Gestaltung**: Weißer Hintergrund mit grüner Outline, grünem Text und Icon
+- **Typografie**: Halbfett (font-semibold)
+- **Inhalt**: Icon + Aktionsbezeichnung
+- **Position**: Konsistent rechts neben der Überschrift, welche angibt, welches Objekt (z.B. Lerneinheit) hinzugefügt wird
+- **Beschreibung**: Diese Aktionen erweitern bestehende Strukturen, sind wichtig aber weniger kritisch als primäre Handlungen
 
+![grafik](https://github.com/user-attachments/assets/f4bea2ab-9174-4df0-ae9d-bc3b5e1ddd7e)
 
-### Benennung und Layout
+### Modifikations-Buttons
+- **Anwendung**: Bearbeiten
+- **Gestaltung**: Transparenter Hintergrund, hellgraues oder schwarzes Icon
+- **Inhalt**: Immer mit Icon (PencilIcon), je nach Kontext mit zusätzlicher Aktionsbezeichnung
+- **Position**: Konsistent rechts neben der Überschrift, welche angibt, welches Objekt (z.B. Lerneinheit) bearbeitet wird
+- **Beschreibung**: Diese Aktionen leiten Änderungsprozesse ein, sollen visuell präsent aber nicht dominant sein
 
-Die aufgelistenten Aktionen werden unterschiedlich auf Buttons dargestellt. Die variierenden Bestandteile sind:
+![grafik](https://github.com/user-attachments/assets/6e1f9751-fe0d-4591-acce-0cf534673803)
 
-* Farbe des Buttons
-* Einbindung eines Icons
-* Einbindung der Aktions-Bezeichnung
+### Navigation und Darstellung
+- **Anwendung**: Mehr anzeigen, Ein-/Ausklappen
+- **Gestaltung**: Transparenter Hintergrund, hellgraues oder schwarzes Icon/Text
+- **Inhalt**: Je nach Kontext Icon oder Text oder beides
+- **Beschreibung**: Diese Aktionen verändern nur die Darstellung, nicht die Daten selbst
 
-Folgende Gruppen existieren:
+![grafik](https://github.com/user-attachments/assets/71ccf708-b2c8-4c58-b5eb-8061c6d0a9c9)
 
-* Buttons für Erstellen- und Hinzufügen-Aktionen beinhalten Icon und Namen der Aktion.
-* Buttons für Bearbeiten- und Löschen-Aktionen beinhalten lediglich das Icon ohne Namen der Aktion.
-* Buttons für Speichern-Aktionen beinhalten lediglich den Namen der Aktion ohne ein Icon.
+### Rücknahme-Buttons
+- **Abbrechen von Prozessen**
+  - **Anwendung**: Abbrechen von Formularen, Workflows
+  - **Gestaltung**: Weißer Hintergrund, schwarze/dunkelgraue Schrift
+  - **Typografie**: Halbfett (font-semibold)
+  - **Inhalt**: Nur Aktionsbezeichnung "Abbrechen"
+  - **Position**: Konsistent in der unteren rechten Ecke des Dialogs / des Fensters
+  - **Beschreibung**: Klare Kommunikation der Handlung beim Verwerfen von Änderungen
 
-| **Aktion** | **Objektbezeichnung** | **Aktionsbezeichnung** | **Icon** | **Hintergrund** | **Schrift und Icon** | **Font** |
-|---|---|---|---|---|---|---|
-| Erstellen | ja | ja | nein| emerald-500 | white | font-semibold |
-| Hinzufügen | nein | ja | ja | emerald-500 | white | font-semibold |
-| Löschen | nein | nein | ja | red | white | / |
-| Entfernen | nein | nein | ja | white | black | / |
-| Bearbeiten | nein | nein | ja | white | black | / |
-| Speichern | nein | ja | nein | emerald-500 | white | font-semibold |
-| Abbrechen | nein | ja | nein | white | black | font-semibold |
+- **Entfernen von Zuordnungen**
+  - **Anwendung**: Lösen von Beziehungen zwischen Objekten (z.B. Autor von Lerneinheit entfernen)
+  - **Gestaltung**: Icon (XMarkIcon) in hellgrau/schwarz
+  - **Inhalt**: Nur Icon
+  - **Position**: Konsistent rechts neben dem zu entfernenden Element
+  - **Beschreibung**: Räumliche Nähe verdeutlicht, dass nur diese spezifische Zuordnung entfernt wird
 
-**Beispiele**:
+- **Schließen von Dialogen**
+  - **Anwendung**: Schließen/Ausblenden von Overlay-Elementen
+  - **Gestaltung**: Icon (XMarkIcon) in hellgrau/schwarz
+  - **Inhalt**: Nur Icon
+  - **Position**: Konsistent in der oberen rechten Ecke des Dialogs
+  - **Beschreibung**: Durch die konsistente Positionierung wird die Bedeutung "Schließen" klar
 
-| **Aktion**| **Bild**|
-|------------|------|
-| **Speichern**  | ![Speichern](https://github.com/user-attachments/assets/78a876ea-f75a-474c-ac27-c938284b6840) |
-| **Abbrechen**  | ![Abbrechen](https://github.com/user-attachments/assets/ef44535e-9751-4080-9cdf-2590d864dd14) |
-| **Hinzufügen** | ![Hinzufügen](https://github.com/user-attachments/assets/4d719b49-22e5-4c6d-b75c-3c22a0f44dad) |
-| **Entfernen**  | ![Entfernen](https://github.com/user-attachments/assets/77db5b13-c880-4701-95ae-c9ddb47a39d2) |
-| **Bearbeiten** | ![Bearbeiten](https://github.com/user-attachments/assets/6ac1cbc1-80ce-4064-962c-428328b8e45e) |
-| **Löschen** | ![Löschen](https://github.com/user-attachments/assets/1f5c6f08-ac13-4295-977a-844902edd13d) |
-| **Erstellen** | ![Erstellen](https://github.com/user-attachments/assets/784d5058-e506-478f-937c-c0be7956dc44) |
+![grafik](https://github.com/user-attachments/assets/2c7a3e58-dc27-44e9-b74b-a872e6eb40f9)
 
-## Button Styles
+### Lösch-Buttons
+- **Anwendung**: Löschen
+- **Gestaltung**: Rotes Icon (TrashIcon)
+- **Inhalt**: Nur Icon
+- **Position**: Konsistent rechts neben dem zu entfernenden Element
+- **Beschreibung**: Diese Aktionen entfernen Daten permanent und sollten besonders gekennzeichnet sein
 
-- Primär: Farbiger Hintergrund, Weiße Schrift, Weißes Icon, Kein Rahmen
-- Sekundär: Weißer Hintergrund, Farbige Schrift, Farbiges Icon, Farbiger Rahmen
-- Tertiär: Weiter Hintergrund, Schwarze Schrift, Schwarzes Icon, Hellgrauer Rahmen
+![grafik](https://github.com/user-attachments/assets/8934e09e-c54f-4a4e-ab29-269c3a0b634c)
 
-- Primär: Speichern, Erstellen, Hochladen
-- Sekundär: Hinzufügen
-- Tertiär: Entfernen, Bearbeiten, Löschen
+## Zusammenfassung der visuellen Hierarchie
+
+| **Buttontyp** | **Hintergrund** | **Text/Icon** | **Inhalt** | **Beispielaktionen** |
+|---------------|-----------------|---------------|------------|----------------------|
+| Handlungskritisch | emerald-500 | weiß | Text (+ optional Icon) | Erstellen, Speichern, Hochladen |
+| Ergänzung | weiß mit grüner Outline | grün | Icon + Text | Hinzufügen |
+| Modifikation | transparent | hellgrau/schwarz | Icon (+ optional Text) | Bearbeiten |
+| Navigation | transparent | hellgrau/schwarz | Icon oder Text | Mehr anzeigen |
+| Rücknahme (Abbrechen) | weiß | schwarz/dunkelgrau | Text | Abbrechen |
+| Rücknahme (Entfernen) | transparent | hellgrau/schwarz | Icon | Entfernen von Zuordnungen |
+| Löschen | transparent | rot | Icon | Löschen |
 
 ### Weitere Regeln
 
 * Singular verwenden (z.B. Skillkarte anstatt Skillkarten)
 * Keine Synonyme verwenden (z.B. Anlegen anstatt Erstellen)
-
-### Gestalt-Prinzipien
-
-Die Positionierung und das Layout der Buttons können mit Hilfe der Gestalt Prinzipien erklärt werden. Untenstehenden wird beschrieben wie die drei Prinzipien Proximity, Common Region und Closure dafür sorgen, dass das XMarkIcon der Entfernen-Aktion korrekt interpretiert wird:
-
-![grafik](https://github.com/user-attachments/assets/d6cda5ae-ad4b-4245-879a-cc172429d47f)
-
-
-* **Proximity**: The "X" icon is placed very close to the text, making it seem like it belongs to the same group. This suggests that clicking on the "X" will affect the text element.
-* **Common Region**: The entire element is enclosed within a border, reinforcing that all parts (text and "X") are related.
-* **Closure**: The border around the text and icon forms a complete unit, further strengthening the perception that they belong together.
-
-Quelle: https://www.interaction-design.org/literature/topics/gestalt-principles
 
 ## Hover Buttons
 
