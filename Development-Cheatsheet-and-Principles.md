@@ -109,3 +109,13 @@ function Component() {
 ```
 
 More information and examples are on their website: https://www.npmjs.com/package/react-hotkeys-hook
+
+### Local Storage
+We have a library for type safe loading and saving data to local storage. 
+
+```ts
+loadFromLocalStorage("test_key");
+saveToLocalStorage("test_key", new Date());
+```
+For this you need to define the storage schema inside the `LocalStorageKeyTypeMap`. E.g. `["test_key"]: Date | { test: string } | number | { objDate: Date };`
+Try to avoid `window.localStorage`.
