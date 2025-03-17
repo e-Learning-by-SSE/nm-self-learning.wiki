@@ -22,6 +22,8 @@ Zur Manipulation von Inhalten der SELF-le@rn Plattform stehen eine Reihe von Akt
 |**Bearbeiten**| Die Eigenschaften einer bereits existierenden Instanz eines Objekts wird bearbeitet.|
 |**Speichern**| Änderungen an einer Instanz eines Objekts werden gespeichert.|
 |**Abbrechen**| Änderungen an einer Instanz eines Objekts werden verworfen und nicht gespeichert.|
+|**Hochladen**| Eine Datei hochladen.|
+|**Mehr anzeigen**| Eine minimierte Ansicht ausklappen.|
 
 **Beispiele**:
 
@@ -61,6 +63,7 @@ Beinaher jeder Aktion ist ein Icon zugeordnet:
 | **Löschen**    | TrashIcon  | ![Löschen](https://github.com/user-attachments/assets/554abafb-ae58-42ee-a85e-57efa4c44f65) |
 | **Entfernen**  | XMarkIcon  | ![Entfernen](https://github.com/user-attachments/assets/fe1a97bd-5b8c-49f4-902b-a4d2a4640e6b) |
 | **Bearbeiten** | PencilIcon | ![Bearbeiten](https://github.com/user-attachments/assets/ff1aed8c-99c3-45fe-a8fa-50870fa54016) |
+| **Hochladen** | CloudArrowUpIcon | ![Hochladen](https://github.com/user-attachments/assets/cd2b9f46-139c-4b71-a584-45e2a231dbe1) |
 
 
 ## Sonstige
@@ -74,8 +77,9 @@ Beinaher jeder Aktion ist ein Icon zugeordnet:
 | **Einstellungen** | AdjustmentsHorizontalIcon   | ![Einstellungen](https://github.com/user-attachments/assets/7be364e7-6197-48c0-a417-cddf5b940f48) |
 | **Autorenbereich** | PencilSquareIcon            | ![Autorenbereich](https://github.com/user-attachments/assets/9aaa8da4-64fd-476a-b87e-50ce1dd382fa) |
 | **Logout**        | ArrowLeftOnRectangleIcon     | ![Logout](https://github.com/user-attachments/assets/c02e4fdc-fa92-4ab8-97ce-465a932243de) |
-| **Hochgeladene Dateien** | CloudArrowDownIcon |![Dateien](https://github.com/user-attachments/assets/f2a7d5d4-5a65-4544-a35c-16710d2cc97a) |
-
+| **Hochgeladene Dateien** | CloudArrowUpIcon |![grafik](https://github.com/user-attachments/assets/3678cf4b-b311-4f84-8aa9-58a02dd730a6)|
+| **Bild einfügen** |PhotoIcon|![grafik](https://github.com/user-attachments/assets/e916a0fd-af2a-46cb-a365-e968e463e229)|
+| **Link einfügen** |LinkIcon|![grafik](https://github.com/user-attachments/assets/cf67b6db-8cab-457e-b094-2c9af8b18ebb)|
 
 # Buttons
 
@@ -140,6 +144,16 @@ Folgende Gruppen existieren:
 | **Bearbeiten** | ![Bearbeiten](https://github.com/user-attachments/assets/6ac1cbc1-80ce-4064-962c-428328b8e45e) |
 | **Löschen** | ![Löschen](https://github.com/user-attachments/assets/1f5c6f08-ac13-4295-977a-844902edd13d) |
 | **Erstellen** | ![Erstellen](https://github.com/user-attachments/assets/784d5058-e506-478f-937c-c0be7956dc44) |
+
+## Button Styles
+
+- Primär: Farbiger Hintergrund, Weiße Schrift, Weißes Icon, Kein Rahmen
+- Sekundär: Weißer Hintergrund, Farbige Schrift, Farbiges Icon, Farbiger Rahmen
+- Tertiär: Weiter Hintergrund, Schwarze Schrift, Schwarzes Icon, Hellgrauer Rahmen
+
+- Primär: Speichern, Erstellen, Hochladen
+- Sekundär: Hinzufügen
+- Tertiär: Entfernen, Bearbeiten, Löschen
 
 ### Weitere Regeln
 
