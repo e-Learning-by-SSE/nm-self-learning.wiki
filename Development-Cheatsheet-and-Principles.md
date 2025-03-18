@@ -1,11 +1,5 @@
 
-## Package and Project Management
 
-### NPM Packages and Updates
-
-### Nx migrations
-
-### Adding a Library
 
 ## Coding
 
@@ -119,3 +113,31 @@ saveToLocalStorage("test_key", new Date());
 ```
 For this you need to define the storage schema inside the `LocalStorageKeyTypeMap`. E.g. `["test_key"]: Date | { test: string } | number | { objDate: Date };`
 Try to avoid `window.localStorage`.
+
+## Package and Project Management
+
+### NPM Packages and Updates
+- `npm update`: Aktualisiert alle Pakete bei denen die Wanted version es zulässt
+- `npm outdated`: Gibt eine Liste an über veraltete Pakete. Es wird nichts geändert
+- Updates von minor version:
+```
+npx npm-check-updates --target minor -u
+npm install
+```
+### Nx migrations
+
+```
+npm install
+npx nx migrate latest --interactive
+```
+Nun wurde eine Migration-Datei angelegt. Um diese auszuführen 
+```
+npm install # erneutes ausführen wichtig!
+npx nx migrate --run-migrations --create-commits
+npx nx show projects
+```
+`--create-commits` wenn man commits für die einzelnen steps möchte. Bei Problemen prüfen:
+```
+nx migrate check
+```
+### Adding a Library
