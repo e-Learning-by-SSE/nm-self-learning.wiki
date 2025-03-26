@@ -38,6 +38,9 @@ To translate a particular word or sentence, ensure that the relevant key exists 
 #### Performing In-Code Translations
 
 ##### Server Site
+Adding your translation data into `/apps/site/public/locales/{language}/{namespace}.json`
+
+> Be aware: When adding new keys to the JSON, you need to restart you server. A site reload is not enough
 
 To provide translations on pages using server-side rendering, import and return translations via the `getServerSideProps` function:
 
