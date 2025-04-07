@@ -41,7 +41,7 @@ This guide outlines the steps to set up a local development environment using Do
 
 7. **Development with npm**:
    - Run `npm install` to install dependencies.
-   - Run `npm run prisma:seed` to prepare the database (errors may occur if the database is not up or if you skipped step 5).
+   - Run `npm run seed` to prepare the database (errors may occur if the database is not up or if you skipped step 5).
    - Run `npm run dev` to start a web server on `localhost:4200` and Prisma Studio, a database viewer, on `localhost:5555`.
 
 8. **Ensure Line Endings are Set to "LF"**:
