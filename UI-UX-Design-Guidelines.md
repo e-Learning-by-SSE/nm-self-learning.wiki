@@ -220,7 +220,6 @@ Nachfolgend werden Varianten, Verwendung, Inhalte und das Layout von Dialog-Komp
 - *Optional:* Eingabefeld (z.B. um PROFILNAME als Bestätigung beim Löschen von Daten einzugeben)
 - Buttons: **Abbrechen**, **Bestätigen**
 
-
 ### Formular
 
 **Verwendung:**
@@ -267,23 +266,13 @@ Nachfolgend werden Varianten, Verwendung, Inhalte und das Layout von Dialog-Komp
 - Elemente werden **vertikal untereinander** dargestellt.
 - Buttons sind **unten rechts** im Dialog gruppiert.
 
----
-
 ## Schließen
 
 - Jeder Dialog enthält oben rechts ein **Schließen-Icon (XIcon)**.
-
----
 
 ## Hinweise zur Umsetzung
 
 - Alle Texte, Labels und Buttons sollten **kontextabhängig** benannt werden (z. B. "Kapitel erstellen" statt nur "Erstellen").
 
-
-****
-
-## Regeln
-
-* Maximal ein Dialog gleichzeitig (keine Dialog-Stacks)
 
 
