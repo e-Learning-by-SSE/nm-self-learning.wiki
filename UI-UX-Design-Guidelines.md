@@ -204,7 +204,81 @@ Im tabellarischen Skilleditor der Skillansicht des Kompetenzerwerbseditors werde
 
 # Dialoge
 
-## Markdown-Editor
+Nachfolgend werden Varianten, Verwendung, Inhalte und das Layout von Dialog-Komponenten beschrieben.
+
+## Varianten
+
+### Hinweis
+
+**Verwendung:**
+- Beim Klicken auf einen „Löschen“-Button
+- Beim Löschen von Elementen (z. B. Daten)
+
+**Inhalte:**
+- Titel
+- Text
+- *Optional:* Eingabefeld (z.B. um PROFILNAME als Bestätigung beim Löschen von Daten einzugeben)
+- Buttons: **Abbrechen**, **Bestätigen**
+
+
+### Formular
+
+**Verwendung:**
+- Beim Klicken auf „Bearbeiten“- oder „Erstellen“-Button
+- Zum Erstellen oder Bearbeiten von Elementen (z. B. Kapitel erstellen)
+
+**Inhalte:**
+- Titel
+- *Optional:* Beschreibung
+- Label + Eingabefeld
+- *Optional:* Weitere Label-Eingabefeld-Paare
+- Buttons: **Abbrechen**, **Erstellen**/**Bearbeiten**
+
+### Auswahl
+
+**Verwendung:**
+- Beim Klicken auf einen „Hinzufügen“-Button
+- Zum Hinzufügen von Elementen (z. B. Autor:in hinzufügen)
+
+**Inhalte:**
+- Titel
+- Suchleiste
+- Tabelle
+- Buttons: **Abbrechen**, **Speichern**
+
+### Information
+
+**Verwendung:**
+- Beim Klicken auf ein Informations-Icon
+- Zum Anzeigen zusätzlicher Informationen
+
+**Inhalte:**
+- Titel
+- Text
+- *Optional:* **Bearbeiten**-Button (rollenabhängig)
+
+## Positionierung
+
+- Dialog erscheint **zentriert** auf dem Bildschirm.
+- Dialog hat eine definierte **Maximalgröße**. Es sollen **nicht** statische Werte wie `w-50` oder `h-50` verwendet werden.
+
+## Layout
+
+- Elemente werden **vertikal untereinander** dargestellt.
+- Buttons sind **unten rechts** im Dialog gruppiert.
+
+---
+
+## Schließen
+
+- Jeder Dialog enthält oben rechts ein **Schließen-Icon (XIcon)**.
+
+---
+
+## Hinweise zur Umsetzung
+
+- Alle Texte, Labels und Buttons sollten **kontextabhängig** benannt werden (z. B. "Kapitel erstellen" statt nur "Erstellen").
+
 
 ****
 
