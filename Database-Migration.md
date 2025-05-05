@@ -23,4 +23,4 @@ This will reset (and wipe) the data base and apply all migrations. As a conseque
    3. Implement the required data changes. The data changes must be automatically be executed when the script is executed, i.e., no export is needed, but the migration function must be called from toplevel of the file. Provide also a try catch block and end the process with an failure code via `process.exit(1)` to interrupt the whole migration script in case of errors. <br/>
    Since these data migration scripts may be implemented to reflect upcoming data changes, they are likely to cause type error checks in future development. It's OK to use `// @ts-expect-error` to suppress these warnings.
    4. Test the new data migration script by executing it via: `npx ts-node --esm --skipProject <path/to/data-migration.ts`
-5. Test complete migration by clearing the local data base and run: `npm run prestart:prod` 
+5. Test complete migration by clearing the local data base and run: `npm run test:migrate` 
