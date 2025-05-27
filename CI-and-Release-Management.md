@@ -12,6 +12,8 @@ Use only for releases:
 
 ### Release routine
 
+> NOTE: With [this commit](https://github.com/e-Learning-by-SSE/nm-self-learning/commit/ce23773bcd318779c9e518f30e9887d244d59d66) was a dedicated release stage introduced which can be used to automate this.
+
 1. Set the version you want inside the `package.json`
 2. Upload a tag. e.g. `git tag v0.4.1 && git push origin v0.4.1 ` 
 3. In jenkins you can to the respective tag build (or the latest commit in master if this applies) and click on "build with parameter". 
