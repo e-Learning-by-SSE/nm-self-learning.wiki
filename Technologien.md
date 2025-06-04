@@ -7,6 +7,8 @@ Zod
 
 
 ## Prisma
+
+### Things to Remember
 1. Use [Transactions](https://www.prisma.io/docs/orm/prisma-client/queries/transactions) when ever Possible 
 
 
