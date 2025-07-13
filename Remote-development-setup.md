@@ -1,10 +1,10 @@
-# Remote-Entwicklung mit Podman & VS Code
+# Remote Development with Podman & VS Code
 
-We offer remote development setups for some of our developers. this is a guide to connect to it:
+We offer remote development setups for some of our developers. This is a guide on how to connect:
 
-## Voraussetzungen
+## Prerequisites
 
-* VS Code lokal installiert
+* VS Code installed locally
 * Extensions:
 
   * Remote - SSH
@@ -12,23 +12,23 @@ We offer remote development setups for some of our developers. this is a guide t
 
 ---
 
-## Schritt 1 – SSH Zugang einrichten
+## Step 1 – Set up SSH Access
 
 ### Linux
 
-1. SSH-Key erzeugen (falls nicht vorhanden):
+1. Generate an SSH key (if not already existing):
 
    ```bash
-   ssh-keygen -t ed25519 -C "deinname@deinefirma.de"
+   ssh-keygen -t ed25519 -C "yourname@yourcompany.com"
    ```
 
-2. Schlüssel auf Remote-Host kopieren:
+2. Copy the key to the remote host:
 
    ```bash
    ssh-copy-id spark@<remote-host>
    ```
 
-3. Host in `~/.ssh/config` eintragen:
+3. Add the host to your `~/.ssh/config`:
 
    ```ssh
    Host dev-server
@@ -39,9 +39,9 @@ We offer remote development setups for some of our developers. this is a guide t
 
 ---
 
-## Schritt 2 – Auf Remote-Host einloggen
+## Step 2 – Log in to the Remote Host
 
-Per Terminal oder VS Code Remote SSH:
+Either via terminal or VS Code Remote SSH:
 
 ```bash
 ssh dev-server
@@ -49,9 +49,9 @@ ssh dev-server
 
 ---
 
-## Schritt 3 – Podman-Container starten
+## Step 3 – Start the Podman Container
 
-Auf dem Remote-Host:
+On the remote host:
 
 ```bash
 podman run -d \
@@ -65,7 +65,7 @@ podman run -d \
 
 ---
 
-## Schritt 4 – VS Code verbinden
+## Step 4 – Connect with VS Code
 
 1. In VS Code:
 
@@ -73,9 +73,9 @@ podman run -d \
    F1 → Remote-SSH: Connect to Host
    ```
 
-2. Host auswählen (z. B. `dev-server`)
+2. Select the host (e.g. `dev-server`)
 
-3. Nach Verbindungsaufbau:
+3. Once connected:
 
    ```
    F1 → Dev Containers: Attach to Running Container
@@ -83,17 +83,17 @@ podman run -d \
 
 ---
 
-## Optional – Secrets sicher handhaben
+## Optional – Handle Secrets Securely
 
 In VS Code:
 
 ```json
 "terminal.integrated.env.linux": {
-  "NPM_TOKEN": "<dein-token>"
+  "NPM_TOKEN": "<your-token>"
 }
 ```
 
-Im Remote-Terminal prüfen:
+Check in the remote terminal:
 
 ```bash
 echo $NPM_TOKEN
