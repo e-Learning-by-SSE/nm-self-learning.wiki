@@ -19,8 +19,8 @@ By default, `next-i18next` expects your translations to be organised as such:
             └── locales
         	├── en
         	|   └── nameSpace.json
-                └── de
-            	    └── nameSpace.json
+        	└── de
+        	    └── nameSpace.json
 ```
 
 Each JSON file represents a namespace and contains key-value pairs that map translation keys to their corresponding strings. For example:
