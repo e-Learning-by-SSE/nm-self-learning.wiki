@@ -33,7 +33,7 @@ Each JSON file represents a namespace and contains key-value pairs that map tran
 }
 ```
  
-To translate a particular word or sentence, ensure that the relevant key exists in all applicable language files.
+To translate a particular word or sentence, ensure that the relevant key exists in all applicable language files. `i18next `also supports parameters and alternative translations based a nummeric value (e.g., singular / plural / zero), which is handled via a [suffix](https://www.i18next.com/translation-function/plurals).
 
 #### Performing In-Code Translations
 
